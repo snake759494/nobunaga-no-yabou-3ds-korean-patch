@@ -1,0 +1,2098 @@
+S	86a55e49216fee	아카오
+S	beb8bd175a6aa7	아카시
+S	c64532a51e25ca	아카마쓰
+S	9e77ee4732b9cf	아키야마
+S	06358247450291	아케치
+S	ffc34cf635bccc	아자이
+S	e22f07574af204	아사쿠라
+S	3359a70ee86c5d	아사노
+S	8d19270ed58d64	아사히나
+S	6be8d03ef66717	아사리
+S	792e2d7ce4af37	아시카가
+S	96d88edef3669b	아시나
+S	87a264f8fd75e3	아타기
+S	a139821583e0d6	아쓰지
+S	378face388d813	아나야마
+S	79f2dff182777d	아네가코지
+S	898e91afefc94a	아마고
+S	42363c9b022c3a	아마노
+S	22de61ff33727c	아메노모리
+S	7890524cc54567	아라키
+S	b9cdafbfd62ceb	안코쿠지
+S	79d7dd8b28297b	안토
+S	17ba34a8f2acd8	안도
+S	811e519293be38	이이
+S	41a040122e06bc	이이오
+S	f750d4c84260a6	이이다
+S	07ed5a3a46cf9a	이케다
+S	abb6c19bb452a0	이시카와
+S	e6f8f34136a55e	이시다
+S	ea1005f9fe9966	이주인
+S	e33a511ec8f3cd	이신
+S	5ed4a3ba5ad437	이즈미다
+S	91c54a3341ce4f	이즈미야마
+S	2c0b2d609d59fc	이소노
+S	6f9c0000869966	이타베오카
+S	f8ff0998478a77	이치카와
+S	a22ca2ce9a2b3a	이치마다
+S	fb07a9a45ff222	잇시키
+S	74b3cabd5b7aa6	이도
+S	0a387fe3167654	이토
+S	83f6c3fb0d65f2	이나토미
+S	f6a89b45fb3e05	이나바
+S	78e5e7c4a9714d	이나와시로
+S	e021567ba09cc6	이마가와
+S	f7631d29e63825	이로베
+S	098ac3e938aae5	이와키
+S	6fceb68b30b3fb	이와나리
+S	3c351aa5abaa50	인도
+S	d7ac19f3a809e4	우에스기
+S	9c128d24e3c24d	우에다
+S	e69ae4cdc16839	우에무라
+S	67df8ad4756cf2	우키타
+S	ff28b8d8db47fd	우사미
+S	cf020f236539e4	우지이에
+S	0dd2ca7c491c42	우스키
+S	6e8b0400a1d565	우쓰노미야
+S	3f55bddc71e524	우도노
+S	3deaef903aa312	우야마
+S	166ba4cc521138	우와이
+S	baad510cd2ee57	운노
+S	89b154a1e44cf4	에네이
+S	112c7ad1c6906f	에리구치
+S	6d4235d4b4b82c	엔조지
+S	023debe2b34da0	엔도
+S	3b0009719d11ec	오우치
+S	456552e919f02e	오우라
+S	1fc0d1842d3d69	오쿠보
+S	f8d172555973b7	오타
+S	2bee55da2999ca	오다테
+S	82dc2c44822d35	오타니
+S	5cf4028515af8f	오토모
+S	b983e4557bb340	오노
+S	53c1a4cfad9a8e	오카
+S	8c315547667263	오카베
+S	0f90ca50056e1f	오카모토
+S	887abd8a18aec1	오가사와라
+S	c834c06aa90f35	오쿠다이라
+S	4e403c28d0e868	오쿠야마
+S	cfcabf2b166684	오사후네
+S	7985055f6d8dcf	오다
+S	cbd4a764b6291f	오니니와
+S	995a17b08a61d2	오노자키
+S	37ed14b34310ef	오노데라
+S	53c9599e36269c	오바타
+S	7362793fa60a49	오부
+S	6b180ecb9e8c1e	오야마다
+S	b6f090c95ce4c8	가이
+S	a1c5908a7749cb	가이호
+S	dc12d19a16e72b	가가와
+S	6920657b1ac604	가키자키
+S	7c07a512058fc5	가키야
+S	a26d8aa7d4ce68	가케이
+S	2c7d9e4eb8cd76	가사하라
+S	5d6780b5f15013	가타기리
+S	5c350664a6efba	가타쿠라
+S	b584b88d71c706	가쓰라
+S	83449edce66fab	가쓰라야마
+S	5c92f753b9062c	가토
+S	fce4fcb6643d65	가토다
+S	2f3c6333783783	가나가미
+S	08237f77f8b551	가나모리
+S	136cb801a9599f	가니
+S	7c8d87dd9a58b9	가네히라
+S	bfb67c6b65c333	가모
+S	6270988b49fa9a	가와이
+S	7f9d0c7e84c8dd	가와사키
+S	3e2e4179a91e1c	간쇼지
+S	1741b6ae8ae1cd	간베
+S	73161f3eed9a7b	기소
+S	28f75897f69cb8	기타
+S	cb1a72dceb9e1b	기타조
+S	622325528bcc16	기타다테
+S	855ec63c6f48b3	기타바타케
+S	5a49f542d7584d	깃카와
+S	748e4428b1a87f	기노시타
+S	9831c6b9b62a62	기모쓰키
+S	b6619bfe216233	교고쿠
+S	78bdef7f88b36b	기라
+S	583e142ad58dfa	기리가쿠레
+S	0657c5fd945f8f	기와키
+S	a4d56dc1dd5e68	구키
+S	34a26edd921b36	구치바
+S	78832544faefd5	구니시
+S	5adf66a8998da9	구노헤
+S	0617885fed9cf5	구마가이
+S	0b7767fb40291f	구루시마
+S	be055ea6991958	구로다
+S	7b49ebf774d6ee	고사카
+S	18ad130fdab705	고소카베
+S	1d6afeebabfe5c	고노
+S	0558dfef291bc9	고쿠분
+S	51a23e1ca0fa00	고지마
+S	d218a4ec218406	고다마
+S	9f852afbb8f58e	고즈쿠리
+S	2dfa913366e401	고토
+S	4758918a277d88	고니시
+S	8864ac18903662	고바야카와
+S	10312b049012b8	고미네
+S	e7ed4e59eeabb0	사이토
+S	99937f2fd5dee8	사에키
+S	d4f02664e22c65	사카이
+S	40d26a48b5f085	사카키바라
+S	eb62817b9ecd48	사가라
+S	55d891a04c060b	사쿠마
+S	be9933981cd659	사케노베
+S	c89ee66aba0e53	사세
+S	ef7cc6d4335fc4	사세
+S	e62b43afb8a866	사타케
+S	12e5b642a1700a	삿사
+S	9069dc3436b6c2	사토
+S	33361e10408c4b	사토미
+S	97b7529730563b	사나다
+S	c18c49bb126f60	사루토비
+S	61b6e9e6769457	사루와타리
+S	3234ea711946d6	시오야
+S	ec722d20ffa366	시가
+S	0df42e5e70c89c	시지
+S	bf739d78c901a3	시시도
+S	0d4bbd76a0571c	시치리
+S	dc6930c837d2f5	시노하라
+S	f45118a3c26a42	시바타
+S	5386b6883ce694	시바타
+S	d084bff1849bd5	시마
+S	bd98b0d86ac94d	시마즈
+S	c98c9e37bce18b	시미즈
+S	7b5b4004162356	시모쓰마
+S	c786dce4a6552b	조조
+S	81d62c3c9b0f2b	진보
+S	efae87635d5b27	스에
+S	2c9d17c68e95a4	스기
+S	c139189cac6b0e	스기하라
+S	d5eaf7bbca21df	스게노야
+S	a0566bade380ea	스즈키
+S	d8ea0ea4b217b9	세키
+S	4d2e4caf1a52be	세키구치
+S	d7b796a65921db	센고쿠
+S	8aa988e4681174	소마
+S	f18bd528dc7563	소고
+S	bb5b7fbaa35447	다이겐
+S	32f10390d3625e	다이도지
+S	84b164f36e0201	다이호지
+S	aa77711346e293	다카시마
+S	7076b910ffc07f	다카하시
+S	edfd79932e8fd4	다가야
+S	cde24c5759660c	다카야마
+S	d1cb2cd8fc305c	다키가와
+S	8283f74b1a6328	다케우치
+S	26262834c71cf8	다케다
+S	bccca0a3a313a7	다케나카
+S	c7a6c2b7039b0b	다치바나
+S	a97bda0ec5ccb2	다치하라
+S	87deee36a2f5ff	다테
+S	e102cf20c68139	다테오카
+S	4f7585240b1871	다나카
+S	d5704074903c39	다니
+S	6f4e2009f89311	다네가시마
+S	ece5175a509d91	다무라
+S	217c9b8b63e72a	다와라
+S	a1ebea49cb3c85	조
+S	fe388918f79378	조주인
+S	e6514fbbd5f6c2	조소카베
+S	b7c7975289e73d	쓰가루
+S	7f69f17e487efd	쓰쿠시
+S	3a5d790af64cac	쓰치바시
+S	de932feee6cab0	쓰쓰이
+S	3c717567f2472f	쓰노쿠마
+S	cf2f6e732130d7	도이
+S	c943b453f28518	도이
+S	efc4e6b30bb799	도이다
+S	8315d57dab2fdd	도도
+S	647c3a3b14f33c	도야마
+S	a9180a0cc44cb8	도가와
+S	ee4e6cd07d38f3	도키
+S	c04d5472796c26	도쿠이
+S	d460349cf5657c	도쿠가와
+S	a74ed2ac7729fe	도쿠야마
+S	29fb1ec69b5872	도자와
+S	cf8e95ac5eedac	도다
+S	fef26e99dac334	도미타
+S	84a666320e944b	도요토미
+S	695dad108e7d8a	도리이
+S	1faa9937035fc9	도리야오
+S	20d3dc10daa000	나이토
+S	9dc868a38a9f17	나오에
+S	c085dea1c1f917	나가오
+S	97afa4916fee82	나가쿠라
+S	321fe868a586c4	나카조
+S	d18cb3003a9c60	나카노
+S	6f591aaa2e110d	나가노
+S	5a6f9b20570a68	나카무라
+S	6880d2a51515cc	나스
+S	9e880654c6bac9	나쓰카
+S	15b743f7b12707	나베시마
+S	453a17baeac977	나미오카
+S	0e4d1d63f76a25	나리마쓰
+S	e774a85ba3ad86	난코보
+S	979d163181857f	난조
+S	2a6aa260c7f98a	난부
+S	576c17f74cd69c	니이로
+S	e6910d95112409	니카이도
+S	4ceb3a6cc38042	니시나
+S	4f27b632c212cb	니와
+S	88ed66c32bc325	누쿠이
+S	c913c930a4cdd2	누마타
+S	3cf4b35d8fb0a5	네즈
+S	0818921a3e2571	노미
+S	37468e10910411	하가
+S	6d424d3b1d1697	하시바
+S	b325b2c7d833aa	하세쿠라
+S	bc92c6e692072f	하타케야마
+S	522f93db035a10	하타노
+S	68262202f5e37a	하치스카
+S	4e415eaa92a30c	하치노헤
+S	1719537f46fe6b	하치야
+S	c96da20d54b79c	핫토리
+S	5032c4280e0647	하나부사
+S	3cc580ba0a4125	바바
+S	dee4adb08ec338	하야시
+S	cf2ba626dbbc4c	하야다
+S	0128c6c769bbcc	하라
+S	f96fc35bcca20d	하라다
+S	4a2c01b876a335	반
+S	9306a3dbac171f	히사타케
+S	a7c8c22ea890e4	히네노
+S	9e296f65c6fbf3	햐쿠타케
+S	1cc875f68de369	히라오카
+S	5527d57bab02a2	히라가
+S	6641701e8a20c4	히라타
+S	3b3b3807e8bbb5	히라쓰카
+S	45ef09c9c722ff	히로나카
+S	3ea7edea3a8601	후마
+S	7f9cd258e3bb88	후카미
+S	31f7befcc5933b	후쿠시마
+S	4da55d9de41d0f	후쿠도메
+S	4d63ae68e00084	후쿠하라
+S	894f92345f5135	후지타
+S	b5a9e7c030a5d8	후나오
+S	c27a265d3b793a	후루타
+S	5e288c2bcef0e2	벳쇼
+S	561152f07937e9	호조
+S	5ecd0f4f0f1d07	호소카와
+S	9cf0250621774b	호소노
+S	f840dc4fa710ac	호리
+S	c7a3ff2e81af44	혼간지
+S	69e56fd8422b3d	혼고
+S	a51a3dcdecb6dc	혼조
+S	b2b45bbe83ab7e	혼다
+S	e7cd3038263377	혼도
+S	5aff864ab5bbf0	마에다
+S	8ceb735ad84d51	마카베
+S	926e1eeace12fe	마가라
+S	e4998a226eeb8b	마키노
+S	c3a8c0e8b0e2dd	마사키
+S	e52c2211f11438	마시타
+S	7d4fcc6c6b6a87	마스다
+S	dac458e748206f	마쓰이
+S	75e6350b218b1e	마쓰다
+S	34adc2b88ae57e	마쓰다이라
+S	0c4ab4fbef4c28	마쓰나가
+S	7cb33e620302ef	마쓰모토
+S	f26aa5151476fe	미우라
+S	c0d04e5e3cb94a	미쿠모
+S	a20e1336a66d22	미즈가이
+S	2df2bfbb8ec60e	미즈노야
+S	ea962b8874119d	미쓰기
+S	46676b253e5854	미야베
+S	c0ad164fa4d721	미요시
+S	5315b7b9b7095c	무라이
+S	0fca42e1841a0e	무라카미
+S	7d356df50dbcf5	멘주
+S	87fe02aecb45a1	모리
+S	3aef232de3ba7a	모가미
+S	f54d5b4e42d35a	모치즈키
+S	40c9015adb29d4	모미이
+S	3dd8419cc08e00	모모치
+S	a5d92301b779e3	모리
+S	e3b090767111a5	모리
+S	9b0d2b228b0534	모리오카
+S	ccd4fe7fb32bba	모리시타
+S	1287c08f3e4999	야자와
+S	d18f5be612bb72	야시로
+S	fef64300f3cdde	야스다
+S	2081109bbbba27	야마우라
+S	847a6b5884a3d9	야마가타
+S	8187e563d80123	야마자키
+S	32abed2e31390f	야마다
+S	0c4f3d8c06292f	야마나
+S	91bcb0c1a845ac	야마나카
+S	506d2356e0bf1f	야마노우치
+S	82dad200fce872	야마모토
+S	5f6a38da3bda44	유키
+S	13966b96e9c7a3	유사
+S	943409570aeef5	유리
+S	98dda3a5ba3bd3	요시오카
+S	e997f9995d6ba9	요시다
+S	1ea635790f66ea	요시히로
+S	4638a15673b567	요시미
+S	72b3b0d5a33836	요다
+S	b3916d3616d2c6	류조지
+S	b757ceb6335cdf	루스
+S	64f2c8359a32a0	롯카쿠
+S	0ebd8548d7f861	와키자카
+S	2d14ea43689817	와다
+S	18b272ed99761b	와타나베
+S	2c19a96b7de25d	미나모토
+S	458a2f12e6c4b1	아베노
+S	f74da6f8eaeda5	구스노키
+S	4a0d25b1861622	사카노우에
+S	3ddad87e9f2a15	스가와라
+S	d56181579c0569	다이라
+S	479729c8774f62	나스노
+S	a67cdd00b0d8ce	무사시보
+S	014f1a2a6afb18	야마토
+S	62f0cd59732dd6	스와
+S	e2963272d6c728	야규
+S	9ce488743d49ea	사사키
+S	3879789aa6615f	미야모토
+S	15eaccf46697a1	마루메
+S	f7c8bbc29c2d29	미코가미
+S	03e14f9631b1f4	도고
+S	b756bcc0302fb0	가미이즈미
+S	188f1618517412	아카자
+S	bfb5559c2bea8e	아마쿠사
+S	7e10bfc0083463	아리마
+S	23e476c3d3ead0	이코마
+S	53e1be0395f23d	이즈모노
+S	722cdd59e2d6fd	이타쿠라
+S	d3b0141988e074	이치조
+S	5ebac035d4f6af	오사키
+S	5da097d34a3024	오가와
+S	140d72834c4368	오쿠무라
+S	d73f2b9a2307a8	가사이
+S	cb9b893bc9f7b3	가신
+S	bcc1f5863b81da	가스야
+S	ea1cc1bb59ee81	가네모리
+S	c14e373c7d2ba9	가메이
+S	c035108cc15729	가와지리
+S	3786550853e848	가와무라
+S	23b15406b6f138	기이
+S	ba8f2d22570eea	기무라
+S	b2246a4e77a0e4	구쓰키
+S	2f083c4ead3fb6	구마베
+S	0657d9d5b15db1	구루마
+S	6cc565c24a61d7	구와나
+S	07df3715464fba	사카자키
+S	83a42cbb3b971f	사노
+S	d6f90f849f699e	시부에
+S	22d8109bc6bee1	시무라
+S	7c0363a7f5952f	시로이시
+S	cfd314688419cf	신조
+S	9262c1987f1898	스기타니
+S	e873f7978429f9	스스키다
+S	c1bee7dc588922	다메
+S	45d400a06e2c2f	데라자와
+S	39efcdd797ddbc	도쿠나가
+S	10d091e67fc6fa	도다
+S	8015b07450703d	나카가와
+S	8055bb221af828	나카야마
+S	83051a53001304	나고야
+S	25ec3ec88c7fe8	나리타
+S	f2f8420beb3788	노베사와
+S	33f5aa4e852ba7	히라노
+S	92add1a72edd57	호리오
+S	48b73ea0fdba06	마에노
+S	3d9ed0aa4dee7c	마쓰쿠라
+S	2c766ba81222be	마쓰노
+S	b35012d60703d6	마쓰마에
+S	279ba10a9aa11b	마쓰라
+S	c6b21ec89781c4	미슈쿠
+S	469228a2922075	미즈노
+S	57d62bdde41224	미조구치
+S	7abce9b32b3a83	무카이
+G	487044ab5e686d	기요쓰나
+G	63cb3f69d26d76	가게치카
+G	b67063ad201b5c	데루즈미
+G	68ae611cc67339	노리히데
+G	ff02622d41dd52	노리후사
+G	621e13ecb0f7e7	마사히데
+G	de0a07bfb49932	요시스케
+G	5c35258ac57318	노부토모
+G	42dc402b9d398e	히데미쓰
+G	c3f8ac9777ec69	미쓰히데
+G	92219d9c6d3288	나가마사
+G	106abf029e225c	히사마사
+G	00419b309ffa2e	가게아키라
+G	d378f8f97a2707	가게타카
+G	d4cebb22d0c5b8	가게타케
+G	0e2acd1dfefe5e	가게노리
+G	b9ea16d01f86cb	요시카게
+G	b6d50d3ed0dd91	노부오키
+G	ae6d6675b14e14	야스토모
+G	ffec0a6fa28f19	야스요시
+G	20260751ebe2ed	가쓰요리
+G	db12e665aae71d	노리스케
+G	dfbf9265358491	요리히라
+G	f4cd0730cde547	요시아키
+G	8266fd5a714fe2	요시우지
+G	f0e11b0088512d	요시테루
+G	e5d67063abf765	모리우지
+G	c8b84366c36358	모리오키
+G	26cce70ed07dd9	모리타카
+G	46b280e8d51ddd	요시히로
+G	24cb1ebfbeb08d	기요야스
+G	6034b2efa1a09a	노부야스
+G	fa7d5281572037	후유야스
+G	9554cffb41dd34	사다히로
+G	4c43d321954825	사다유키
+G	c1c448331e5a24	고스케
+G	fb0a6fa0613ff8	노부키미
+G	74f8f48b86a6a4	노부쓰나
+G	966991f2dd6702	요시요리
+G	7b72de060b01a8	요리쓰나
+G	d0893291a504b4	가쓰히사
+G	9d4006df514a74	하루히사
+G	e2fe1486ce65d6	요시히사
+G	98050600296766	가게쓰라
+G	b4b92d8e4bcf35	다카시게
+G	aa763c316067a9	야효에
+G	a9eee9d69d6928	우지쓰나
+G	cc8707b5abb0b1	무라시게
+G	2dd52e9a7f3ea3	에케이
+G	032d06fa36f60c	사네스에
+G	ba2e676785ec65	시게스에
+G	e6c5843266f31c	지카스에
+G	33bbb918e881cd	미치스에
+G	7a7fd729399a4c	모리나리
+G	18fc52c754d349	나오마사
+G	97231ab35b73b5	쓰라타쓰
+G	b5c32cf01c3412	오키히데
+G	f28fccd4df1e45	가쓰마사
+G	b36c21485ba945	쓰네오키
+G	7c2ad8e2283ee7	데루마사
+G	80b57f2ce1fdd6	나가마사
+G	7b21a4f5190fe5	가즈마사
+G	4a3505a767218f	다카노부
+G	23fba83dbe0ea7	야스나가
+G	1293e88992cfbc	미쓰나리
+G	007875608a6e23	다다아오
+G	f5698ccf654a11	다다무네
+G	e146de3545fc56	스덴
+G	2fd9130e1c1d10	다네키요
+G	bb85d5a566ec65	후루야스
+G	09e2a00f36adc3	마사요시
+G	dee8a4fba3a09f	가즈마사
+G	4c5af6ac604590	고세쓰사이
+G	92ab4116aaddb8	쓰네요시
+G	21ce2a699c0aaa	아키자네
+G	c96687001a3ca4	시게자네
+G	d20e639888f7fc	요시키요
+G	5417e83e080f51	요시사다
+G	6fa75627598f08	요시미치
+G	ac13ce81d4f9a8	요시유키
+G	f2d1ce4d90e492	요시히로
+G	9d7c9b4c596132	스케타카
+G	a071b6cf99d0b9	스케야스
+G	46d8528e6a9c55	요시마스
+G	c032a041bda4ec	스케나오
+G	b60038a03a65e5	스케히데
+G	551a0b8e3427aa	잇테쓰
+G	cc87a6c236cd34	모리쿠니
+G	a337baf03a3a72	모리타네
+G	e47bd0317e0060	우지자네
+G	d2313ffb8f2237	요시모토
+G	067f8925ceb40a	나가자네
+G	a2ac1dd34ab91b	시게타카
+G	ebbd578532b240	도모미치
+G	f4eb61e8bbf5cf	요리모리
+G	c6c806e2eeea54	요리야스
+G	18abe2b96d8f8c	가게카쓰
+G	0bede038c8c2eb	가게토라
+G	abb36bad52074f	가게노부
+G	509588c7182864	겐신
+G	d2ff44be0f7d4a	노리카타
+G	9cf12f909f093d	노리마사
+G	114ae8584a364f	노리모리
+G	06716e47495792	도모나오
+G	0ea88ca9d808a0	요리타카
+G	caa59aef8b8f4f	다다이에
+G	3218165293fa36	나오이에
+G	b0071dd1cf98fa	히데이에
+G	0554736a11f877	사다미쓰
+G	dd768aa4aec266	사다나오
+G	f89b09b0d253f6	보쿠젠
+G	7c9c78594c89b6	모리무네
+G	882c52dcc90c96	아키쓰구
+G	6bbbf284f711b6	아키하야
+G	9c3c1c3259661d	구니쓰나
+G	becc26806bd665	히로쓰나
+G	0dba84bc3988a0	우지나가
+G	7b4db2a39e2804	나가테루
+G	513cb558bce622	나가모치
+G	9b7dc20c3c8601	히사카네
+G	c581148705b5a6	가쿠켄
+G	a24238b20263f3	로쿠로
+G	da2e78bc42c57e	다네하루
+G	7a4fbd4095d180	노부쓰네
+G	a151a39aba0496	노부타네
+G	744617a92f8b95	나오쓰네
+G	be8a21900ad94a	모토노부
+G	10b09b3017ea9f	사다쓰나
+G	1a100831a656dd	요시나가
+G	d76c5eb49da4d3	다메노리
+G	22688e8fab406d	다다스케
+G	cdbeede057f17d	다다치카
+G	01e7ed2c85302e	다다요
+G	eac31a703b07bd	나가야스
+G	0eda064d33f9a3	사다히사
+G	4b26ec796482c1	스케마사
+G	ff49c20ab7eee8	요시자네
+G	9515fc9f6489fe	요시쓰구
+G	2e7d5dfe4c220e	소린
+G	1cc3dde62a0831	지카이에
+G	548f6c0e2e32ef	요시무네
+G	04c23db551395d	하루나가
+G	314b2f9712b8d3	이에토시
+G	cb25a0d4afd595	도시카쓰
+G	d15113bbb6bc3c	요시마사
+G	a3a8641d33c0d1	나가모리
+G	6aa5dd7a930dea	마사쓰나
+G	82ec4eca9f1b4f	모토노부
+G	0895b363a09a95	겐이쓰
+G	f213549dc869d8	젠테쓰
+G	ea73c8735fe38c	사다요시
+G	d88b77534dd1e2	나가토키
+G	6115d21e0caa54	노부키요
+G	d25189b25ebba9	히데마사
+G	8ba55ee498a972	사다요시
+G	a79e3cfc8fde1b	노부마사
+G	9c10f5933015c1	히타치노스케
+G	28e8c1eb539b51	사다치카
+G	36117c497a2fd7	쓰나나오
+G	286ea0be383103	우라쿠사이
+G	cc3c6261ba0d1c	노부카쓰
+G	e9a9f32a21dbea	노부카네
+G	08a87022f5c3e2	노부타카
+G	3007af2c92b631	노부타다
+G	e021bef221ebea	노부나가
+G	48a68feb112942	노부유키
+G	618f41555071b6	쓰나모토
+G	718ebb4038428c	요시나오
+G	6cb7d0a6ede7e1	쓰구미치
+G	06e2357d6474a8	데루미치
+G	01fb9227f897eb	노부사다
+G	14b5255a2ab2fc	노리시게
+G	4e3f7372793c93	도라마사
+G	bb67112066f167	노부시게
+G	b551daf74e2385	소운
+G	49a96f355fd485	쓰나치카
+G	2af45e3cbb0d67	지카카즈
+G	85dd38a3fdb706	모토카게
+G	75b1a332fe3fd8	가게이에
+G	64f20d7331b6c8	쓰구나리
+G	7fa6fc8065716e	미쓰나리
+G	c6af2ab256fe48	주조
+G	79fcc3538cf130	마사타카
+G	94b6f68515b82d	가쓰모토
+G	a62b2ed5262e15	가게쓰나
+G	4cb6e6b47b6ac6	모토즈미
+G	6a0d28ace51179	우지모토
+G	3576f9b9019877	기요마사
+G	4e0316ab80bf99	요시아키라
+G	f84f8e8687963b	기요시게
+G	030ef1d1c8b981	모리하루
+G	e9adcd52b5eb59	나가치카
+G	e742bc43a0aa8f	사이조
+G	c0475fec7115e2	쓰나노리
+G	7f0da776a17279	우지사토
+G	c0fb39003f8723	가타히데
+G	2d0cb0f82aa4c7	사다히데
+G	cd135a01e8c158	히데유키
+G	a8f7de9eb4a40c	요시무네
+G	9cc1e43e40d160	스케나가
+G	31e5893c97d5fa	쇼케이
+G	1686780acba116	도모모리
+G	be9fd38ce12810	요시마사
+G	008e64fc5a6dbd	노부치카
+G	3150651f5f7e1d	가게히로
+G	7ed7324229556e	다카히로
+G	7b722cf4449328	도시나가
+G	6921e665311a4c	도모노리
+G	4b50f2e325d836	도모후사
+G	381f4c67d513d6	도모후지
+G	23cf724e6bed32	하루토모
+G	0c07932f2bf4ec	마사나리
+G	bdf28db68c4cbe	쓰네야스
+G	fd9d75d538b745	히로이에
+G	21cb13c1493833	모토나가
+G	2b2b3a43a8a2fe	모토하루
+G	936413dae49830	마사나오
+G	479fc79adf7c4c	가네모리
+G	d294c1857e729d	다카쓰구
+G	dded9536803eab	다카요시
+G	046461ef625f7b	지카사다
+G	2b41db5bd28069	지카자네
+G	e90296037cb4ce	스케모리
+G	57d0b29ec37546	모리타카
+G	41beecf56a2d21	요시타카
+G	4ab2ae5c80c581	미치요시
+G	660cf58db70f7e	모토스케
+G	0fb9602ad22c00	사네치카
+G	6f37f3e85e8d2e	노부나카
+G	2b246a76297455	마사자네
+G	bd99814b446e5a	야스자네
+G	ef03d1619e37cb	노부나오
+G	4e98400c2d34a8	모토나오
+G	ad6a291d52f2e6	나가치카
+G	4bf66ed9431762	미치후사
+G	fdb7c777cf24e1	미치야스
+G	e8e83314f94376	간베에
+G	438542742d8246	모토타카
+G	a884c122322a75	마사노부
+G	0a9bbaebb84567	지카야스
+G	bf850ed2c5865b	미치나오
+G	69e32a23c5103c	미치노부
+G	7566ef37a68b95	모리아키
+G	0da2745508afca	사다오키
+G	b1c3c622c494cc	모토시게
+G	79af35edb6f890	나리카타
+G	9190d05c1107a6	나리타다
+G	2a57406d2e66d4	나리히데
+G	f7b4ad641edf4f	도모마사
+G	45444bf9d2daf8	가타토요
+G	f762ec437bc97f	가쓰모토
+G	675b259d81f692	마타베에
+G	9ab78e286b295d	유키나가
+G	b8d6ff8bbbb562	다카카게
+G	2404a7c8774534	히데아키
+G	12386f41be344e	히데카네
+G	545bd69c7d810a	요시치카
+G	ba018018d31009	다쓰오키
+G	141d918e1987ea	도산
+G	fdd309603568a4	도시미쓰
+G	bf6148322880bd	도모노부
+G	1d2636de746cd4	나가타쓰
+G	1506ca0b6a7980	요시타쓰
+G	787ef54b4397c0	고레노리
+G	6c196cca292cba	이에쓰구
+G	ac7fe768c67701	다다쓰구
+G	58dd31bbf5c80a	야스마사
+G	6f7705162cdecd	하루히로
+G	9ead849dc5fba0	요시히
+G	87ff42c9187159	요리후사
+G	248360ad1a6a5e	노부히데
+G	0b31dc9671841c	노부모리
+G	75f8074ea2ff56	모리마사
+G	9b7ae566bbcae7	야스마사
+G	7c3dae4745c558	히데쓰나
+G	0b136e9d7fd5ad	기요무네
+G	461d7e84f862ee	다네쓰네
+G	0cebdda53f6fe8	모토요시
+G	37db89edb5357d	사다타카
+G	c60871708a4524	요시카타
+G	a2b75a29bbc0b3	요시카도
+G	ca0703f4e6cb7a	요시시게
+G	0169b956b608d8	요시노부
+G	f1440c23a1587b	요시노리
+G	57509a68bda8a0	나리마사
+G	c5beeb22268363	다메노부
+G	460efd054ef67e	요시노부
+G	a9ec91973441c3	요시타카
+G	d30f01ca9c6508	요시히로
+G	d72bac4691547b	요시야스
+G	ebad04b385d05c	요시요리
+G	829083eb60e459	다이스케
+G	0c8efe3595e73f	노부유키
+G	1ad515ebcc4ff9	마사유키
+G	c4c0a37e452b7d	유키타카
+G	b9f99b150466b2	유키무라
+G	4dc1bb715dcbf9	사스케
+G	c960b6a6230128	노부미쓰
+G	3cc575150be17f	요시타카
+G	82fe324d2130ce	지카모리
+G	0a2d9c4dd41163	히로요시
+G	16ea7a18c75140	다카이에
+G	0d70f3636f3edb	요리치카
+G	f874d257d78e66	나가후사
+G	f6047641492ee8	가쓰이에
+G	0d9c81d0987454	가쓰토요
+G	a2b8cea921dc59	가쓰마사
+G	5b8180baf18e24	시게이에
+G	726d6bfa3631f8	쓰나사다
+G	afa1dc86f9324a	나가아쓰
+G	2dfff203282e51	사콘
+G	5b564f93a90745	이에히사
+G	c3fb6fb85bf305	다카히사
+G	62039519451bad	다다쓰네
+G	97ae5db2030762	도시히사
+G	a2b5d324d14911	도요히사
+G	c96c0eb2997da1	무네하루
+G	c2b455ea69a1e0	라이쇼
+G	67686fa31042ee	라이류
+G	c88510f12deaf7	라이렌
+G	39537ec52e269c	마사시게
+G	5a45b9b6b632ec	다다히로
+G	442458f42e176c	나가스미
+G	f1db7d9b97c4aa	나가나리
+G	3146c3b0980574	나가모토
+G	80fa45cfeaa70f	하루카타
+G	1f113c53053d35	시게요시
+G	b6c815327bbd54	모리시게
+G	d597c306ba4bab	가쓰사다
+G	60cdea32176a66	마사사다
+G	204ac49d1ab95b	사다유
+G	948cea9abf8e20	시게카네
+G	89612a87344652	시게토모
+G	3a40ebf38e71f6	시게히데
+G	e10f50213bfe73	시게야스
+G	f47a458867ed81	모리노부
+G	cbe4735a71aa4f	우지히로
+G	b0c1ef0fc9a956	히데히사
+G	9c113c69c7cfc4	요시타네
+G	dd98c6e1303d7d	가즈마사
+G	d4ff853cc28bd7	마사야스
+G	2a9a2a2d4819dd	셋사이
+G	e69f104abb79f9	마사즈미
+G	f89837364b11ee	아키타네
+G	2284ed4d5f3b47	쇼운
+G	afcc8ffeb48d69	마사히로
+G	ab7d9c53c736a3	우콘
+G	11ada4546ee644	가즈마스
+G	0d2332f3c78b24	히사모리
+G	cbdb64aeb78d7f	신겐
+G	8564825c448ef7	노부카쓰
+G	97defd36f46c36	노부카도
+G	c6bb3a7498e9c8	노부시게
+G	d49c744c8eea4c	노부토요
+G	b4b6344a53dac5	모토아키
+G	e376fcbce61261	요시노부
+G	d33fde07a5fef7	한베에
+G	f5d061ee48fe79	도세쓰
+G	6ba767a1ae5cb3	무네시게
+G	3960c91399e980	히사쓰나
+G	e2926fac4baaea	사네모토
+G	3082c55d8f3a19	시게자네
+G	57a1e0397475be	다네무네
+G	d7064585f5592f	데루무네
+G	cf67dba2814fc1	하루무네
+G	166d174790399f	마사무네
+G	89a6398c2c5197	미쓰시게
+G	f509b9e7f19bdf	요시마사
+G	fb0ce5a4f14d54	다다즈미
+G	5cf9ae8b393103	도키타카
+G	1df3dbaa8580cd	다카아키
+G	0554a5ad3ca6af	지카카타
+G	c07f1a659b5a44	지카모리
+G	92b7c4e33c9aaa	쓰구쓰라
+G	350570b324a21d	쓰나쓰라
+G	9ef953a6c32e3a	쓰라타쓰
+G	b8f5841bd63dff	모리아쓰
+G	4352d5e5d45c8f	구니치카
+G	fcc3b61d5edf09	노부치카
+G	81c0d993a6fd5d	모토치카
+G	5cbed701f63130	모리치카
+G	e0a34bbcce8ddf	노부히라
+G	9526d4e683a35e	고레카도
+G	218859c25f9506	모리시게
+G	5f5d31dd3b2662	사다쓰구
+G	74171ee8fe0951	준케이
+G	274ef199a196db	조케이
+G	935e3c0ae47261	세키소
+G	aa24af3d18b558	기요요시
+G	f8dce5566e20dc	다카모리
+G	ce5f0b300784a9	다카토라
+G	cdcc34f32b430a	쓰나카게
+G	2a87384e61c74f	마사카게
+G	cd9398343a7cc5	히데야스
+G	8ea7160b54f2ea	미치야스
+G	1b53c9f1c34b72	요리쓰구
+G	afc5c291887628	미치토시
+G	b3124af6e4f86e	이에야스
+G	09bdd41576083c	히데타다
+G	a5ee3a1fbb80c9	히데야스
+G	b7cf38e362eccf	노리히데
+G	cda82e1779cf99	마사시게
+G	83ed0c45e1515f	미치모리
+G	3733c5adb92fa7	모리야스
+G	29164b68f5530a	가게마사
+G	ac650fbad2e367	우지자네
+G	127e5c8e6b535c	다카자네
+G	e71b8b73384061	히데요리
+G	38af67a13a7c15	모토타다
+G	f68202f9eb7bc6	미쓰히데
+G	a0dd49882e3104	다카하루
+G	66e51c2de7aab2	마사토요
+G	3508bb680189dc	가네쓰구
+G	e577d8a5d367cd	스케마사
+G	b6b99654c16fca	후지스케
+G	13ec7430441b26	무네토키
+G	6a5720c6f99688	다네후지
+G	c7162b9a502930	나리마사
+G	67ba8bb3ce0ddf	나리모리
+G	13c88536983c5f	후지사다
+G	582b0ab1b1953a	하루쓰구
+G	6fe237c5146b37	다카스케
+G	1c02d165716f4d	마사이에
+G	992e53e910ba33	가쓰시게
+G	f8da515aa3c5ce	기요후사
+G	7e80f9ebdb5604	나오시게
+G	1c4975f281d7b6	아키무라
+G	f258558aea52b1	덴카이
+G	771bf456039d84	무네카쓰
+G	39d7f7c74b01ba	도시나오
+G	f1d3fe9b3e0212	하루마사
+G	8fafff9b938d18	마사나오
+G	423d61bbd76fd8	다다모토
+G	92f7606d6057de	모리요시
+G	5933bb26d6757a	나가히데
+G	b54173358b3f08	후사사다
+G	714e4a91047984	스케미쓰
+G	adfe3b9db8fccc	진파치
+G	85bb984b923e8d	다카사다
+G	acfa40a8ed64ea	다카쓰구
+G	97c8f07b370a37	히데나가
+G	549dad83088051	히데요시
+G	f2dfb544a764dc	쓰네나가
+G	ea6381cc992ea1	요시쓰나
+G	53eb95166a3a2d	요시노리
+G	ce00780b253dd7	하루미치
+G	8fd3866760d41e	히데나오
+G	d943f03178fd1d	히데하루
+G	07b9aa378dc6dd	무네나가
+G	14e26a7d766919	고로쿠
+G	1a89b5cf30a4ae	마사요시
+G	6618bbb53b3467	요리타카
+G	c81039fbd5fa9e	도모사다
+G	2bf5ce6954a647	한조
+G	963553718af1e4	마사나리
+G	bb01cf1e3fe304	마사유키
+G	e3d7dcedf1b739	모토히데
+G	171ef572b243ed	노부후사
+G	c0c9ca75c7f332	히데사다
+G	d34b816c6a2e9e	도키사이
+G	1dbee098e7eb52	나가요리
+G	298fdf8aad1ef8	지카나오
+G	d905bea7157b35	지카노부
+G	311d601f871d8a	히로나리
+G	fd546436972296	도모카네
+G	8c2daac4504e99	나오후사
+G	e8c0890802298f	후사자네
+G	d3c1f0030a11d5	기요노리
+G	7d7fc89daa3025	노리시게
+G	9687d0dcea7772	다메히로
+G	e3748c06758cfb	다카카네
+G	d7f3758945c674	고타로
+G	5be36efa63dfce	나가토모
+G	9635cbdeee4a71	마사노리
+G	80b810370d8b11	지카마사
+G	602436a258c839	노리시게
+G	acaa03b45d8bfc	사다토시
+G	e6312187c66392	스케나리
+G	cf7f45300475ef	야스쿠니
+G	c93928bbbf340a	아키나오
+G	82a6455f2e29cc	오리베
+G	3c7cbe4784d297	나가하루
+G	01c73cdfaabf55	나리하루
+G	a07f52b6d181ad	야스하루
+G	b04cf7687bce8f	우지쿠니
+G	fed83bd9f349aa	우지테루
+G	dc7bc9c0d5e18f	우지나오
+G	acffa49f0af246	우지노리
+G	306254d846046c	우지마사
+G	14838b18aae448	우지야스
+G	85e2b5092c1bbe	겐안
+G	8b3fc10b00ddf4	쓰나시게
+G	61aaa6af4001eb	다다오키
+G	bb0f7c5ae4f5da	후지타카
+G	d69eaddf073794	후지아쓰
+G	6818179c5c46e6	교뇨
+G	611a4b70ec27de	겐뇨
+G	eec894add0a7cb	도키히사
+G	10464356c52bd0	시게나가
+G	1e66bea359b187	시게쓰구
+G	1dcfb6286e6439	다다카쓰
+G	92583df17f6101	다다토모
+G	7abeed1714794f	다다마사
+G	85f6f4a8b7b624	마사즈미
+G	00c598f0dc3ca8	마사노부
+G	3cb09f44bd0fe1	다다치카
+G	79d9b1f0daca5f	게이지
+G	ae4f2fa7643e6b	겐이
+G	1b2c54f7a1651c	도시이에
+G	57d36bf1b86dac	우지모토
+G	509f534cb887eb	나오타카
+G	cd22adaeb6f7e3	히사나카
+G	90d55a07bce59f	다메하루
+G	5f5cc5ce192a48	도키시게
+G	79eec7c792581f	도키타다
+G	165bdeca38c813	노리토키
+G	ffe03590efb59b	요리타다
+G	4f73f492189e87	후지카네
+G	dac00f61a010bb	모토요시
+G	fb08d1efc97502	무네노부
+G	046144b15667f5	야스유키
+G	aa71b56914a99f	노리히데
+G	86d5e900f01374	다다테루
+G	544ec99f1c6f74	다다요시
+G	9c028281d66562	히사히데
+G	3d006d8135662f	히사미치
+G	a5c5d9e0bd10bf	즈쇼노스케
+G	ea61827354a40b	사다모치
+G	991425a8e3ca0e	시게모치
+G	5aa8cc868ca397	다네시게
+G	40856bd7418c23	마사무라
+G	2c6f893215d49d	아키쓰나
+G	9ab63117cf3efa	게이준
+G	78211c83b3223a	나가유키
+G	1c7948d71d3ac3	나가요시
+G	0f8f3dae08c0e6	마사카쓰
+G	8db51cf1934bdf	마사야스
+G	be7648408e4f8b	요시오키
+G	bea77094b57583	요시카타
+G	2bee4905a18dce	요시쓰구
+G	5a2ace18b1acdc	사다카쓰
+G	2a5f5d118e2ca1	다케요시
+G	7a7ea083853a0a	모토요시
+G	df711f2aa29270	가쓰테루
+G	ebb8e213751152	다카모토
+G	0364b24a49fcd7	데루모토
+G	a5b5ca40dab8e3	히데모토
+G	04e9be482a356d	모토키요
+G	156af2c8fca3cd	모토나리
+G	74e6542c5cdfdb	요시아키
+G	aa0ed65cbfd058	요시모리
+G	3398b4f8d2c8f8	노리나리
+G	82d4f11951b2e2	산다유
+G	adb6edcf8462ba	다헤에
+G	72555b4a52201d	나가요시
+G	a8521ff8e11ba5	요시나리
+G	3226ca741d36f4	란마루
+G	5ae4f2e346cb8f	노부모토
+G	9e097cc0509dc3	미치요
+G	a122eb477b3139	요리사다
+G	44c4f6de8ac768	요리야스
+G	96cc95b5ab9b30	가게요리
+G	54cd18b6d9969f	아키모토
+G	83cddeb6ccc585	가게모토
+G	0276eb495eea7f	요시모토
+G	c920856a1a0eea	구니키요
+G	ee8aba154af7c3	마사카게
+G	803ff89c90753c	나가노리
+G	e2b0f33372c190	아리노부
+G	02478ad6e93c01	무네아키
+G	dab2a08a48a2ca	스케토요
+G	2bcf1ebed85da5	도요쿠니
+G	dfa01799275315	도요사다
+G	5249540e617a14	시카노스케
+G	f7b82d6dc68b11	가즈토요
+G	fac0776d99093e	간스케
+G	0abedfafb218b5	도모카쓰
+G	e71bbc9d1165c7	하루토모
+G	b3d1020b3eb1d7	쓰구미쓰
+G	27a61d3de758a0	모리미쓰
+G	dd2682b175c386	가마노스케
+G	a0ce37e77ca1c7	사다카쓰
+G	be5b6702bb6fab	나가마스
+G	04088e7adae118	시게토시
+G	accb0303563ba1	아키타다
+G	e8874edd1885ac	히로요리
+G	6c729e543cde8b	마사요리
+G	66e09a854ed2c7	노부시게
+G	c08df8d9a01c7a	이에나리
+G	caf8e78f8eac24	다카노부
+G	9155e01f19420e	나가노부
+G	507ce23fa4e198	노부치카
+G	d90ea3ac4ca838	마사이에
+G	829a183497f182	아키무네
+G	eebc54c67bbf2b	요시하루
+G	f02bbca4704a10	아키타메
+G	fdbb6572330ff6	고레마사
+G	5e89d0fba7e8a2	모리쓰나
+G	fabdd6f2308f6c	요리토모
+G	6640f0ca23f050	다카우지
+G	0302f11fbfb29e	세이메이
+G	909b8ad5234ca1	요시나카
+G	a4967d121d3340	아키이에
+G	1900e863e48b2d	마사시게
+G	9308c54ce50cbd	다무라마로
+G	09be5f013b1621	미치자네
+G	09b6438b62f8b7	마사카도
+G	5683c7983c158b	요이치
+G	723701c211a9c1	도키무네
+G	aaf9caf849bb09	요시쓰네
+G	360c54ee8ff0a9	벤케이
+G	03e595767eaac0	다케루
+G	877274e32d5a04	소운
+G	d87935680b82f1	도칸
+G	bc5749de1bb176	소젠
+G	72195608b6472e	우지치카
+G	dc41406ba7fb95	노부히데
+G	cbfd9a81431f0e	다메카게
+G	013acf85e04aaf	스케마사
+G	5f8488d80d90db	쓰네히사
+G	67346fcbac3817	이에카네
+G	25ffb32899ee29	노부토라
+G	271ce639687672	소테키
+G	6c8eb84af18996	렌뇨
+G	652fdcb093db22	단조
+G	02d91d7a27ac9d	시즈카
+G	076242b97eee79	이치
+G	8c55e9b616d7a1	자차
+G	affc11c7063694	기초
+G	2abc4d8336d2dd	오네
+G	03068a3ffd20dd	긴치요
+G	bda1acecfd3a80	가라샤
+G	d4d3d594cd91f4	마쓰
+G	0c87e38ea41ed1	지요
+G	4ae8008a5af70f	고료닌
+G	2a5aff8fefb896	고마쓰
+G	a9784515f3fa7b	센
+G	cd642f2fb9b95a	무네요시
+G	c070676b880344	무네노리
+G	9ea89f7af256e9	고지로
+G	0babda6e285afa	무사시
+G	f8be3234238d6f	나가요시
+G	7b0d5f9d1275a2	덴젠
+G	db0765789dea65	주베에
+G	7041187f88dc93	시게타카
+G	64d21b60e301e2	잇토사이
+G	7f81c410769074	요시이에
+G	70f17ba91956d5	요시나가
+G	a0d297825b8de2	도키사다
+G	eddeeedd67bea1	도요우지
+G	bf1391940949ba	하루노부
+G	5e5e4018a33801	나오타카
+G	f09fdafc2dff9b	나오토라
+G	b308a226f994ce	가즈마사
+G	0d99e672cd1dda	지카마사
+G	43644fa1fec734	오쿠니
+G	ec3bde738c1bbb	가쓰시게
+G	2ae035c12fd511	가네사다
+G	8706e26fa2d46c	스케마스
+G	d704dfc17ff1ea	사다미치
+G	e95f04adcd1a6f	시게야스
+G	b11083b6dfac8f	요시타카
+G	231dee67a2870b	요시하루
+G	a48ab98fdd164b	스케타다
+G	2f5df21d058a80	나가토미
+G	e2ed6907e97d30	히데노부
+G	f5d76e1c4a6fa6	가게노리
+G	b3c5ec2169209b	고지
+G	d5e2705f004a69	다케노리
+G	77cb5075352660	시게나가
+G	eba826549d18bb	요시시게
+G	3b2dad8bc490da	고레노리
+G	5e9764f1af0547	요리사토
+G	f262cde2a5239f	히데타카
+G	bb4ef8e66efa48	시게요시
+G	27a180071c7a6f	시게후사
+G	0cd092a63eb82e	시게나리
+G	79741fd2de6e16	다카토모
+G	1325039204cb60	모토쓰나
+G	7619dcbf7899ea	지카나가
+G	0927ddcc366b50	쓰나타다
+G	fbb264f9fc8a4b	요시나리
+G	0946d68445221d	후쿠
+G	b6d9ae882a8934	나오모리
+G	8a3fb5bafaf591	모리노부
+G	3ccc58479127ff	후사쓰나
+G	56fc6bf2c66447	지카쓰구
+G	4a257c138fe7f6	마사미쓰
+G	58b64fdb183904	아키야스
+G	d9bbf34a302161	무네자네
+G	b51a2e2a39920f	나오요리
+G	92a402be71e5a7	젠주보
+G	3f254795978769	가네스케
+G	9a36f7036630ed	가쓰토시
+G	5a1bc916e418ce	시게카도
+G	0f1bc07b88a958	히로카도
+G	45e4d2bde8aabc	히로타카
+G	919f1f5c6090c8	이에미쓰
+G	d640593699a7e6	나가마사
+G	6b8f19d7295a69	가쓰시게
+G	02faad0f233304	시게마사
+G	deb57703fef1dc	노부타카
+G	0e2f7b1832fa0a	기요히데
+G	07308d80e7cb9b	가즈우지
+G	1251e115976b78	데루모리
+G	98558d2fb5cbea	산사부로
+G	44dfa3b748a2a9	스케하루
+G	b6f090c95ce4c8	가이
+G	e71e10a3cb878b	나가시게
+G	811d3977a8c5fe	미쓰노부
+G	36c5efd357e279	히데쓰구
+G	b6e6f75da9eef9	이에마사
+G	99708ad9e89cbd	야스나리
+G	f91bbdee1a1dd4	라잔
+G	13332276602100	나오유키
+G	03ff2e94e6b323	요리카쓰
+G	45ce5a3769e7ab	나가야스
+G	2fd0bc3b38c16a	요시하루
+G	cd5742c1b2f3ea	도시마사
+G	93f08a29958f05	나가야스
+G	f8d1160a828ccd	시게모토
+G	3fa0f2b08b6afd	요시히로
+G	fca12fbdd4880f	시게노부
+G	ca55465636d86f	안진
+G	37472e8aea33b2	마사토모
+G	0da33e901589f5	가쓰나리
+G	7bb0f15a135eb1	히데카쓰
+G	57ec1bcfa08eb2	이사
+G	01ea772f45dc8c	세이카이
+G	008b877df07a1e	가쓰나가
+G	5bebed1dddc817	모토야스
+full	3c1b089c0114f2	아카오 기요쓰나
+full	5e696edf342404	아카시 가게치카
+full	4a1d08d0209507	아카시 데루즈미
+full	9bc6cfcfff5a07	아카마쓰 노리히데
+full	9006f4b53f8860	아카마쓰 노리후사
+full	72e2cdb1a110ed	아카마쓰 마사히데
+full	6ac805cb01565e	아카마쓰 요시스케
+full	02b4c07ea2a1e2	아키야마 노부토모
+full	d69a65f3dfa58c	아케치 히데미쓰
+full	c87fc1c2a0db9e	아케치 미쓰히데
+full	df643556fa23d0	아자이 나가마사
+full	f110efdceb6a94	아자이 히사마사
+full	994d03e08fb2c5	아사쿠라 가게아키라
+full	db85aa2ed90273	아사쿠라 가게타카
+full	46cf7432ab8d5c	아사쿠라 가게타케
+full	6b2fc2f48bbd8a	아사쿠라 가게노리
+full	5ef891016f2643	아사쿠라 요시카게
+full	832a65fcaf783c	아사노 나가마사
+full	363de54f70400f	아사히나 노부오키
+full	f7b109d60dddde	아사히나 야스토모
+full	9054cc100fc643	아사히나 야스요시
+full	8fe8bbf399e86c	아사리 가쓰요리
+full	48fbc9983e9e3e	아사리 노리스케
+full	742be94b028689	아사리 요리히라
+full	274694f48750c1	아시카가 요시아키
+full	f7dd3238054c68	아시카가 요시우지
+full	e41783b04a62ff	아시카가 요시테루
+full	20e06b825bd768	아시나 모리우지
+full	9846689132c704	아시나 모리오키
+full	d2bfe51aa61ca8	아시나 모리타카
+full	4c991fb50b4ef5	아시나 요시히로
+full	deb49e4bbe67ce	아타기 기요야스
+full	ea913dd8bfcdaf	아타기 노부야스
+full	4fb7c77139954b	아타기 후유야스
+full	1b61a8408ec857	아쓰지 사다히로
+full	2b0701bd64023a	아쓰지 사다유키
+full	a42e9ce34bc7d5	아나야마 고스케
+full	45b6de89d55be3	아나야마 노부키미
+full	56b14ae804e775	아네가코지 노부쓰나
+full	8fc584b0ec50b7	아네가코지 요시요리
+full	e502795c7b1001	아네가코지 요리쓰나
+full	415fc951bcaba0	아마고 가쓰히사
+full	d8c51ebbfdd22b	아마고 하루히사
+full	1ef751f24247d6	아마고 요시히사
+full	ff4f1a14babc68	아마노 가게쓰라
+full	839d9ebb6016c1	아마노 다카시게
+full	45a68329f207bd	아메노모리 야효에
+full	49750b41a32fcf	아라키 우지쓰나
+full	a57dafc73b1eb6	아라키 무라시게
+full	36f66398878be9	안코쿠지 에케이
+full	0e15d50aa47814	안토 사네스에
+full	a7e8f197cfa825	안토 시게스에
+full	cbbf0ba6ed73c7	안토 지카스에
+full	ec37775314bef8	안토 미치스에
+full	94b63e9cdf0a85	안도 모리나리
+full	a327477efb47f3	이이 나오마사
+full	41a0ef77af5f74	이이오 쓰라타쓰
+full	c281f389f3420f	이이다 오키히데
+full	ec208213c8446e	이케다 가쓰마사
+full	3f144291a47767	이케다 쓰네오키
+full	355f26a4207260	이케다 데루마사
+full	eee4ada3a44c07	이케다 나가마사
+full	feb3c12af28a36	이시카와 가즈마사
+full	84f2129c23ca18	이시카와 다카노부
+full	6df73b3d167758	이시카와 야스나가
+full	99ca4954d63894	이시다 미쓰나리
+full	176d0a2b853ed0	이주인 다다아오
+full	0e3c98c959c72d	이주인 다다무네
+full	94bc536154cbf8	이신 스덴
+full	df2221234be536	이즈미다 다네키요
+full	90eebdbe9d642e	이즈미야마 후루야스
+full	05a9a6da8a966a	이즈미야마 마사요시
+full	221c1d5fa536a9	이소노 가즈마사
+full	8d2d2fc124366b	이타베오카 고세쓰사이
+full	ed4f52125c2127	이치카와 쓰네요시
+full	1c84e331d8c17f	이치마다 아키자네
+full	ca8f702d9af35c	이치마다 시게자네
+full	8cb55e8cdbb8cd	잇시키 요시키요
+full	8a902f7135aaf1	잇시키 요시사다
+full	ece67cb6df8c2c	잇시키 요시미치
+full	a7f9304ee2eb38	잇시키 요시유키
+full	f824c9f5708fb5	이도 요시히로
+full	ba51c49272f7f5	이토 스케타카
+full	bc2d630825700e	이토 스케야스
+full	61e89975d09727	이토 요시스케
+full	d5e76db9880a9d	이토 요시마스
+full	c283ea19e0a046	이나토미 스케나오
+full	08f5b6c167d717	이나토미 스케히데
+full	75bd45625d7441	이나바 잇테쓰
+full	76022a1eea2c7a	이나와시로 모리쿠니
+full	1aac0245f600d8	이나와시로 모리타네
+full	f639bc4ced69cf	이마가와 우지자네
+full	ba3e7527023a59	이마가와 요시모토
+full	55dd60aacbc4b2	이로베 나가자네
+full	c9e1a99df0132d	이와키 시게타카
+full	d6028ea3a6acec	이와나리 도모미치
+full	3a9a6ed9fd8500	인도 요리모리
+full	7bf0b4a1a1b14a	인도 요리야스
+full	a0b24f14ee2864	우에스기 가게카쓰
+full	2bdca589b9e258	우에스기 가게토라
+full	2ddc8001e96462	우에스기 가게노부
+full	00f03d378c9c30	우에스기 겐신
+full	6b9bef100688a6	우에스기 노리카타
+full	d8f7581e7528d9	우에스기 노리마사
+full	efe9d534ad6eb8	우에스기 노리모리
+full	f5494503de495e	우에다 도모나오
+full	c6357466d479ea	우에무라 요리타카
+full	190efa08a42a16	우키타 다다이에
+full	1aa1f3244337ef	우키타 나오이에
+full	fab6595866d85f	우키타 히데이에
+full	09e74c049ba374	우사미 사다미쓰
+full	6fc03ceaf45f7f	우지이에 사다나오
+full	907c0d24080949	우지이에 보쿠젠
+full	e13bbe37d2d655	우지이에 모리무네
+full	227ea45a91153b	우스키 아키쓰구
+full	77dbff373371e3	우스키 아키하야
+full	e806331d4ef2ad	우쓰노미야 구니쓰나
+full	e1545aaf7f7ec3	우쓰노미야 히로쓰나
+full	c498b86ba738f2	우도노 우지나가
+full	5af3b7abbba200	우도노 나가테루
+full	e1a58473d7cb79	우도노 나가모치
+full	432223bc4f818c	우야마 히사카네
+full	18368d6dd5b834	우와이 가쿠켄
+full	4c2e730b6933ac	운노 로쿠로
+full	82b2533331ff2a	에네이 다네하루
+full	438c3c01e026dc	에리구치 노부쓰네
+full	fe2bf065af96a3	엔조지 노부타네
+full	9179331d58c853	엔도 나오쓰네
+full	19c6bb7eb09469	엔도 모토노부
+full	b6899d7ce2654e	오우치 사다쓰나
+full	c764e97003be04	오우치 요시나가
+full	3738ea04921a1a	오우라 다메노리
+full	18a0fc8a27a0c3	오쿠보 다다스케
+full	1466c1f6e3dd8f	오쿠보 다다치카
+full	ce808cfb5a0893	오쿠보 다다요
+full	e03a1305791193	오쿠보 나가야스
+full	d2878926b2c1a4	오타 사다히사
+full	325033ff4e1859	오타 스케마사
+full	e3a315acaad53d	오다테 요시자네
+full	87632c53fae648	오타니 요시쓰구
+full	f0ab5c4d9575a4	오토모 소린
+full	5486c142846c57	오토모 지카이에
+full	bb49c07b1e8995	오토모 요시무네
+full	1609cfd63d84c6	오노 하루나가
+full	487a337f52827a	오카 이에토시
+full	d0f7035565f788	오카 도시카쓰
+full	4f9d500bc4a4fa	오카 요시마사
+full	6448ae8bd23551	오카베 나가모리
+full	df02d739ea3f4f	오카베 마사쓰나
+full	d9a737919dd8d2	오카베 모토노부
+full	f83c5ebc51bd69	오카모토 겐이쓰
+full	027e99cc7ffac2	오카모토 젠테쓰
+full	f325121288f044	오가사와라 사다요시
+full	8f76c8ad19d73a	오가사와라 나가토키
+full	79c2a145b4812e	오가사와라 노부키요
+full	ec1ae1d20ff0c6	오가사와라 히데마사
+full	df043b2b88cb0c	오쿠다이라 사다요시
+full	fdc1e75dfb1970	오쿠다이라 노부마사
+full	e011adef1d263f	오쿠야마 히타치노스케
+full	3d7788f661df62	오사후네 사다치카
+full	60e113f9635ac2	오사후네 쓰나나오
+full	c0611cf23b1ca4	오다 우라쿠사이
+full	f0e74fef0b6285	오다 노부카쓰
+full	80f50d4cd98500	오다 노부카네
+full	9d5b4054c55dad	오다 노부타카
+full	ddf7398dcbb23d	오다 노부타다
+full	6ba27b975f013f	오다 노부나가
+full	a10980a5634aa9	오다 노부유키
+full	3acf7761a48e15	오니니와 쓰나모토
+full	932c3c2849871f	오니니와 요시나오
+full	f198879b20d6cb	오노자키 쓰구미치
+full	b16f9aac31aad1	오노데라 데루미치
+full	5bbcb04f5f1292	오바타 노부사다
+full	23061120e0d4a5	오바타 노리시게
+full	7450a038cc6c9c	오부 도라마사
+full	cff44c5dd1ac2a	오야마다 노부시게
+full	fffc8ee4c8bb16	가이 소운
+full	1c07e47cd2a382	가이호 쓰나치카
+full	c0bd2c8dc4acb9	가가와 지카카즈
+full	a09237f2528739	가가와 모토카게
+full	6d5e56694b1022	가키자키 가게이에
+full	76b703fe665db8	가키야 쓰구나리
+full	5f3475f08104de	가키야 미쓰나리
+full	19d4dd8dbbdec0	가케이 주조
+full	ef4bf31dce2f33	가사하라 마사타카
+full	ae5c3e0c3cce99	가타기리 가쓰모토
+full	de7104c52b5f84	가타쿠라 가게쓰나
+full	0c04bf57f68fbd	가쓰라 모토즈미
+full	9b548f85d764f6	가쓰라야마 우지모토
+full	1babed92e087e5	가토 기요마사
+full	5a8c9809adc578	가토 요시아키라
+full	52a3872e5870e5	가토다 기요시게
+full	dc16f6ceb69a44	가나가미 모리하루
+full	61093d00c9b745	가나모리 나가치카
+full	08bb7ba2bc54e1	가니 사이조
+full	1b6a8479ac0180	가네히라 쓰나노리
+full	e565481a3c0b69	가모 우지사토
+full	d624728d5b0ea8	가모 가타히데
+full	d9fdc69f982968	가모 사다히데
+full	1af3af82f8fddb	가모 히데유키
+full	a95fbb286ab70e	가와이 요시무네
+full	b8d5a703e7149b	가와사키 스케나가
+full	e4741ad6f3ff13	간쇼지 쇼케이
+full	cba8d39373f169	간베 도모모리
+full	363a578f5e76d6	기소 요시마사
+full	d8c3eb2eab7c7d	기타 노부치카
+full	5c00819987b387	기타조 가게히로
+full	b0db0b053aff63	기타조 다카히로
+full	69b449365bfb37	기타다테 도시나가
+full	716d9cd3349c58	기타바타케 도모노리
+full	704a28a8dba096	기타바타케 도모후사
+full	5efe709295638e	기타바타케 도모후지
+full	36931657f2d2d1	기타바타케 하루토모
+full	27a9c418417a3b	기타바타케 마사나리
+full	f8d5661b380fba	깃카와 쓰네야스
+full	43ac934b8d377b	깃카와 히로이에
+full	60eec811531221	깃카와 모토나가
+full	70ed250427caf4	깃카와 모토하루
+full	231c5e2f58a306	기노시타 마사나오
+full	56a954451ac09b	기모쓰키 가네모리
+full	ac06f534f8a1f0	교고쿠 다카쓰구
+full	4744df444701bd	교고쿠 다카요시
+full	e70d64c6c5eab9	기라 지카사다
+full	bee12b04ded281	기라 지카자네
+full	b848349db1794e	기리가쿠레 사이조
+full	0f3d33f1785fc9	기와키 스케모리
+full	8c8854d1cec7ab	구키 모리타카
+full	53c430354684d1	구키 요시타카
+full	0937e1fd7d49fa	구치바 미치요시
+full	2eff77da132dc5	구니시 모토스케
+full	ab23bce14fa3c0	구노헤 사네치카
+full	08af2a7cec9ce6	구노헤 노부나카
+full	0a6da4063b5daa	구노헤 마사자네
+full	2ef052a77005bc	구노헤 야스자네
+full	fd9785436078c0	구마가이 노부나오
+full	3cf72999e2efd7	구마가이 모토나오
+full	536176d0c46148	구루시마 나가치카
+full	7492d4fb75c977	구루시마 미치후사
+full	0af447160c12de	구루시마 미치야스
+full	875714e8157414	구로다 간베에
+full	4d7ceb732195bb	구로다 나가마사
+full	226eda15db997b	구로다 모토타카
+full	f9f65ab869801c	고사카 마사노부
+full	3c05b22c1fe36f	고소카베 지카야스
+full	579bf4bfbf27ff	고노 미치나오
+full	df0eb1cb840c40	고노 미치노부
+full	f48fae5e52b9ec	고쿠분 모리아키
+full	656b922897d603	고쿠분 모리우지
+full	cc260f6a4151ee	고지마 사다오키
+full	b7fc84e2cced0e	고지마 모토시게
+full	8482b958802a6a	고다마 나리카타
+full	390f2398c67695	고다마 나리타다
+full	73a9ed07f03ac7	고다마 나리히데
+full	cc0cee0986bd54	고즈쿠리 도모마사
+full	70d1a5c5d5207f	고즈쿠리 나가마사
+full	945b2a903affc5	고토 가타토요
+full	445692672ee3d0	고토 가쓰모토
+full	26cad567e9cb32	고토 마타베에
+full	f4e914bfd38b0d	고니시 유키나가
+full	121a9e4b7c1320	고바야카와 다카카게
+full	0815c68aefe620	고바야카와 히데아키
+full	a6db8657d8a39a	고바야카와 히데카네
+full	da81621e1657d8	고미네 요시치카
+full	ab5cd0fc59f980	사이토 다쓰오키
+full	76002d2fafc1da	사이토 도산
+full	87380db4ade2b8	사이토 도시미쓰
+full	ffe5e7e80996e7	사이토 도모노부
+full	a1667ef4458ae1	사이토 나가타쓰
+full	89c36459e876af	사이토 요시타쓰
+full	32cc6040677156	사에키 고레노리
+full	6928e8974252e0	사카이 이에쓰구
+full	88ec258cb626a6	사카이 다다쓰구
+full	31a51fb47cb2f6	사카이 다다요
+full	0eef356c2931e4	사카키바라 야스마사
+full	b6cf27f5670f5a	사가라 하루히로
+full	72bd8c6d6994a1	사가라 요시히
+full	3b5cb07264c37c	사가라 요리후사
+full	87762b392bfa52	사쿠마 노부히데
+full	9d934edd40ddb2	사쿠마 노부모리
+full	483809eccc526f	사쿠마 모리마사
+full	cd557fa165e69a	사쿠마 야스마사
+full	ae5d0790be232e	사케노베 히데쓰나
+full	ba4689d7b64c31	사세 기요무네
+full	c8d2dbe878927d	사세 다네쓰네
+full	c45e81e7ad07ff	사세 모토요시
+full	f34fa592335f9c	사타케 사다타카
+full	4f5c6c3c871e3e	사타케 요시아키
+full	129d7c7615f182	사타케 요시카타
+full	b823e5af1f8e9e	사타케 요시카도
+full	d79e72f2cecc13	사타케 요시시게
+full	7197f4eab9b990	사타케 요시노부
+full	d38179b34a0d52	사타케 요시노리
+full	db4411d4a4e65e	사타케 요시히사
+full	c4dfbfc9e96a89	삿사 나리마사
+full	507e1c0eb9a227	사토 다메노부
+full	d1d49a1208e9a4	사토 요시노부
+full	8fab128a8961cc	사토미 요시타카
+full	817c0828af7af6	사토미 요시히로
+full	9000c538fb4204	사토미 요시야스
+full	b8ae5575a0d9d9	사토미 요시요리
+full	1cfeccff577a57	사나다 다이스케
+full	9737d635aa3465	사나다 노부쓰나
+full	13a956068a43f0	사나다 노부유키
+full	47b9da2d8f9608	사나다 마사유키
+full	1e68a74fb4d862	사나다 유키타카
+full	5baf48dfc8b870	사나다 유키무라
+full	fb73052b3a7193	사루토비 사스케
+full	afd1e7ddf03900	사루와타리 노부미쓰
+full	2a46f316878367	시오야 요시타카
+full	786d5a388a0e75	시가 지카모리
+full	a769345b57bbc0	시지 히로요시
+full	a1724e36f611f3	시시도 다카이에
+full	b462cdb41df57b	시치리 요리치카
+full	73cccb3e892744	시노하라 나가후사
+full	ff151f82e6f763	시바타 가쓰이에
+full	280c7d9f3d287f	시바타 가쓰토요
+full	f9fbe112dbb0fb	시바타 가쓰마사
+full	273b7a90f95514	시바타 시게이에
+full	87de03167cf837	시바타 쓰나사다
+full	8a305a5665b419	시바타 나가아쓰
+full	0d4316379159fd	시마 사콘
+full	3639db2d0a2303	시마즈 이에히사
+full	bcfa6015dee21a	시마즈 다카히사
+full	09398eca504b1e	시마즈 다다쓰네
+full	9633d8cb8ca59b	시마즈 도시히사
+full	751116ce66f1f2	시마즈 도요히사
+full	bb2fa6da055c86	시마즈 요시히사
+full	b1b897d4b0b609	시마즈 요시히로
+full	ae948243a93b1c	시미즈 무네하루
+full	be4c697a0e4205	시모쓰마 라이쇼
+full	b1161354eb32c3	시모쓰마 라이류
+full	824040d4ff0ba2	시모쓰마 라이렌
+full	450f80265eff1f	조조 마사시게
+full	6dba51d71ffd07	진보 다다히로
+full	70f07cf356ca3d	진보 나가스미
+full	ffa20f3601743f	진보 나가나리
+full	cce5fd1936ecaf	진보 나가모토
+full	c300a9dfb5cb6a	스에 나가후사
+full	f763d2dae0885c	스에 하루카타
+full	73230dda350164	스기 시게요시
+full	d7407061dd2f32	스기하라 모리시게
+full	183e3d7530e5df	스게노야 가쓰사다
+full	d3c2c5d9ae6b89	스게노야 마사사다
+full	c0676a1ac2b616	스즈키 사다유
+full	40e548fc165304	스즈키 시게카네
+full	cf34ba385dfd14	스즈키 시게토모
+full	97b1e5a84a61af	스즈키 시게히데
+full	5e38c94b536ced	스즈키 시게야스
+full	44d515c3108a9a	세키 모리노부
+full	68677ffbaff4a5	세키구치 우지히로
+full	6475e795343835	센고쿠 히데히사
+full	97e731e1fa13b0	소마 모리타네
+full	050e28974ffdd8	소마 요시타네
+full	d594c405a8f8f9	소고 가즈마사
+full	8f7218aac1c628	소고 마사야스
+full	14e7b38568f905	다이겐 셋사이
+full	785fda2e462fa0	다이도지 마사시게
+full	6e4e20513e4930	다이호지 요시우지
+full	3b0ae826a853e7	다카시마 마사즈미
+full	af5b2c32830f92	다카하시 아키타네
+full	e553b4d7fa732c	다카하시 쇼운
+full	a97b0a057ea9f6	다가야 마사히로
+full	ae269abfe254f4	다카야마 우콘
+full	ba3229d4e513f2	다키가와 가즈마스
+full	4dabd6f8dabf19	다케우치 히사모리
+full	6a79ff21845d05	다케다 가쓰요리
+full	d65a323f5ecf8a	다케다 신겐
+full	ca028907a4f5aa	다케다 노부카쓰
+full	d66789114dd715	다케다 노부카도
+full	d96df70c8e1085	다케다 노부시게
+full	cd020e03a882dd	다케다 노부토요
+full	2b5c95e516042c	다케다 모토아키
+full	5518b3471abf0a	다케다 요시노부
+full	b6f81efe64d3c4	다케나카 한베에
+full	8d46c3f8086b78	다치바나 도세쓰
+full	45093a810ad077	다치바나 무네시게
+full	f319583d2b2ef8	다치하라 히사쓰나
+full	89785f6f0e4e59	다테 사네모토
+full	b4bfa981b9da3b	다테 시게자네
+full	c97958f3e9d161	다테 다네무네
+full	be905641ce7219	다테 데루무네
+full	f9eb67edd8d174	다테 하루무네
+full	cf4d95bfc43378	다테 마사무네
+full	9bba10e785f473	다테 모리시게
+full	e1a835dd1137ef	다테오카 미쓰시게
+full	ea4cacb89afed2	다나카 요시마사
+full	200d189410d52e	다니 다다즈미
+full	97ffdff144f6c5	다네가시마 도키타카
+full	27977fbabc9790	다무라 다카아키
+full	3dd9ee3748bc06	다와라 지카카타
+full	270360e2cdf4c6	다와라 지카모리
+full	88990dd8b95eeb	조 쓰구쓰라
+full	513c94cdb608e8	조 쓰나쓰라
+full	7a916e3cd8d071	조 쓰라타쓰
+full	0a5ac97991cd5f	조주인 모리아쓰
+full	d64aba0a12710e	조소카베 구니치카
+full	06c1545f6cc513	조소카베 노부치카
+full	6a2c041ac88768	조소카베 모토치카
+full	0f41b2a93ddaff	조소카베 모리치카
+full	1af0b97284d5a7	쓰가루 다메노부
+full	aa0afba9040e31	쓰가루 노부히라
+full	4c1cb7e2cc784d	쓰쿠시 고레카도
+full	948806e6554def	쓰치바시 시게타카
+full	58b303f4dc5b4b	쓰치바시 모리시게
+full	1f9979a10263cf	쓰쓰이 사다쓰구
+full	be16ee61ec6f9c	쓰쓰이 준케이
+full	e7051d6feb3fa3	쓰쓰이 조케이
+full	e85c4d01f4ba09	쓰노쿠마 세키소
+full	4eef5e7bd59def	도이 기요무네
+full	f8fc5a43eab533	도이 기요요시
+full	ff399d580c98b6	도이 도시카쓰
+full	cd8565fef24c2b	도이다 다카모리
+full	5ab7afe4041bf9	도도 다카토라
+full	f3dd74c6c4c6c1	도야마 쓰나카게
+full	a75a59ed29f2ef	도야마 마사카게
+full	a443501ec4253b	도가와 히데야스
+full	be9d3dd698e45d	도가와 미치야스
+full	7875bf877b69fa	도키 요리쓰구
+full	87c6f84483a59f	도쿠이 미치토시
+full	893e90cc4debee	도쿠가와 이에야스
+full	eb4681785b53a8	도쿠가와 히데타다
+full	d0463673f9784e	도쿠가와 히데야스
+full	175fcbef63dff4	도쿠야마 노리히데
+full	15fee90dbb47ac	도자와 마사시게
+full	ae8d90220002e2	도자와 미치모리
+full	a932d62527c971	도자와 모리시게
+full	f31507af11efc8	도자와 모리야스
+full	5e09140ca86dd4	도다 가게마사
+full	6a943fcb3ea788	도미타 우지자네
+full	4de57f83633f17	도미타 다카자네
+full	db7027adc7c5b1	도요토미 히데요리
+full	10ba6f02028209	도리이 모토타다
+full	ea05f047d29d27	도리야오 미쓰히데
+full	946e8d52e8ae7d	나이토 다카하루
+full	4f4825af20d1ae	나이토 마사토요
+full	94e3ce24322704	나오에 가게쓰나
+full	61e3ae7163b157	나오에 가네쓰구
+full	e1adb513df8ee5	나가오 마사카게
+full	427d3c17ba7812	나가쿠라 스케마사
+full	61f3e15ef8664c	나카조 후지스케
+full	7283a62f380ef3	나카노 무네토키
+full	79a35b3e1c1d9e	나가노 다네후지
+full	5dcc60fde7691c	나가노 나리마사
+full	0cb95de8e9ce88	나가노 나리모리
+full	260e31e795dac2	나가노 후지사다
+full	37bb61df724e94	나카무라 하루쓰구
+full	171e7984ee2401	나스 다카스케
+full	13c395b9c4af75	나쓰카 마사이에
+full	3a337c2dd9b542	나베시마 가쓰시게
+full	b1d46fb8f0759f	나베시마 기요후사
+full	9af0acb03eede8	나베시마 나오시게
+full	588944a83942ea	나미오카 아키무라
+full	1eb0a2e4627584	나리마쓰 노부카쓰
+full	90b2490110cb9a	난코보 덴카이
+full	1d9123170571f1	난조 무네카쓰
+full	b400113cd6efd8	난부 도시나오
+full	41d0994cd5b1a2	난부 노부나오
+full	6b5945f10ac169	난부 하루마사
+full	af43189485af2d	난부 마사나오
+full	1232c5ac1ab0bb	니이로 다다모토
+full	bda126a0b59913	니카이도 모리요시
+full	e75d0df6a7c7ad	니시나 모리노부
+full	04be116f96f039	니와 나가히데
+full	df32e81b7a7839	누쿠이 가게타카
+full	897f6875113488	누쿠이 후사사다
+full	7f400b67536c03	누마타 스케미쓰
+full	5528896adf1e91	네즈 진파치
+full	39f4c6f82a727b	노미 무네카쓰
+full	8281aa6b51c640	하가 다카사다
+full	83bf1327e50d71	하가 다카쓰구
+full	8a2c206d2e8cf9	하시바 히데나가
+full	cf3724312afbb2	하시바 히데요시
+full	cf6d9131864469	하세쿠라 쓰네나가
+full	bb12fc5c01eb0e	하타케야마 요시쓰나
+full	6ea1c9b5cca23d	하타케야마 요시노리
+full	0cd1d45f8d3fcc	하타노 하루미치
+full	1bc227b68974fb	하타노 히데나오
+full	9c15e301bcfff7	하타노 히데하루
+full	d69c76b3768bc0	하타노 무네나가
+full	ea49ebcc8bd0b1	하치스카 고로쿠
+full	55c6e30f5c162a	하치노헤 마사요시
+full	a78ddc00f94b6b	하치야 요리타카
+full	7f1ec64faf0c82	핫토리 도모사다
+full	1ad5ffffd976a9	핫토리 한조
+full	d0907cb8595a25	하나부사 마사나리
+full	d8f11cbe44ad61	하나부사 마사유키
+full	3d2dca9f5f83b0	하나부사 모토히데
+full	4ee95c26d25f57	바바 노부후사
+full	3a5e22265862e7	하야시 히데사다
+full	a7834e449749b7	하야다 도키사이
+full	64d512d997917d	하라 나가요리
+full	2182fd39b315c0	하라다 무네토키
+full	d61181b90a1ff2	반 나오마사
+full	572e9396f762df	히사타케 지카나오
+full	c700089f7afec4	히사타케 지카노부
+full	cafb503fb665b3	히네노 히로나리
+full	50cd6da99013d4	햐쿠타케 도모카네
+full	c9a61e04755ddd	히라오카 나오후사
+full	bec3fe66ac91bd	히라오카 후사자네
+full	940518f14dd42c	히라가 모토스케
+full	5d6c0d6d571e44	히라타 기요노리
+full	05c7c43a79d335	히라타 노리시게
+full	e60aa10a375dc4	히라쓰카 다메히로
+full	ee2f87fece85e3	히로나카 다카카네
+full	92d9f986da58bc	후마 고타로
+full	2b9b12905f0076	후카미 나가토모
+full	a893e81ea8039e	후쿠시마 마사노리
+full	245c0a7bcb2a7f	후쿠도메 지카마사
+full	b8fce31df7a457	후쿠도메 노리시게
+full	e27b6219b2bec2	후쿠하라 사다토시
+full	5b9ed2bd45f0ed	후쿠하라 스케나리
+full	f811dbc12dfe5c	후지타 야스쿠니
+full	2e4a8a29815686	후나오 아키나오
+full	e05862a453e470	후루타 오리베
+full	b3a4cebe9ca4c6	벳쇼 나가하루
+full	0951c36b3fd100	벳쇼 나리하루
+full	d2f873a53be1d4	벳쇼 야스하루
+full	f488bb9466dfa9	호조 우지쿠니
+full	1c643a42cd40df	호조 우지테루
+full	e85eb67b64b2ae	호조 우지나오
+full	825f7b817ca3df	호조 우지노리
+full	0dc215a47b716b	호조 우지마사
+full	19e99e351fb44a	호조 우지야스
+full	cca08997e2f0e6	호조 겐안
+full	0f7ea9db44ea0d	호조 쓰나시게
+full	e523f6cb1cea54	호소카와 다다오키
+full	6caff20a42655b	호소카와 후지타카
+full	27bc9f7d3635d6	호소노 후지아쓰
+full	a7bc9e07937cb9	호리 히데마사
+full	ad64ba31100e2c	혼간지 교뇨
+full	12309c0dc8c4a2	혼간지 겐뇨
+full	ffcc4ca8b67139	혼고 도키히사
+full	c4a7cf6d60c3cc	혼조 시게나가
+full	dd9516f3f04e74	혼다 시게쓰구
+full	23358be473c969	혼다 다다카쓰
+full	245610e3fe3e6e	혼다 다다토모
+full	c4bbfeef107cec	혼다 다다마사
+full	d53a3b344566f2	혼다 마사즈미
+full	c41e2d1d04b628	혼다 마사노부
+full	733227d3680979	혼도 다다치카
+full	10ee2d938b151b	마에다 게이지
+full	fe10495b77b5df	마에다 겐이
+full	39afead87b1eb1	마에다 도시이에
+full	a54a6d10c802fa	마에다 도시나가
+full	1cd89b904f5dd7	마카베 우지모토
+full	96d93ad20f891e	마가라 나오타카
+full	8cc4c24dec9c43	마키노 히사나카
+full	73c001469f96ef	마사키 다메하루
+full	674451178cda21	마사키 도키시게
+full	fcd78c4e425c43	마사키 도키타다
+full	dc9f3e225e3826	마사키 노리토키
+full	5a12ebd8463757	마사키 요리타다
+full	32d0aff82e3dd1	마시타 나가모리
+full	c8ff4d286254d1	마스다 후지카네
+full	9549e4a83ad7ac	마스다 모토요시
+full	9a4e9342a69510	마쓰이 무네노부
+full	b80b729d2c09b6	마쓰이 야스유키
+full	07c64c49580894	마쓰다 노리히데
+full	b49825ff9703b5	마쓰다이라 다다테루
+full	24039c3da45ede	마쓰다이라 다다요시
+full	47082a9fa88199	마쓰다이라 노부야스
+full	c36f9341990347	마쓰나가 히사히데
+full	57a247b4da1818	마쓰나가 히사미치
+full	d76bf1b1046556	마쓰모토 즈쇼노스케
+full	349320cf24aa8e	미우라 모토타다
+full	9e499f2b47be2d	미쿠모 사다모치
+full	81e48ed95f734e	미쿠모 시게모치
+full	60ece93f6e7807	미즈가이 다네시게
+full	d501fd035ee76d	미즈노야 마사무라
+full	068a5362153e98	미쓰기 아키쓰나
+full	53019451ce760a	미쓰기 구니쓰나
+full	3c8d1971b3d87d	미야베 게이준
+full	cebe9320b7a5eb	미요시 나가하루
+full	28e10f38f13898	미요시 나가유키
+full	9e2887c4529083	미요시 나가요시
+full	bf2d72de81a5c5	미요시 마사카쓰
+full	ba0ad78c43a59e	미요시 마사야스
+full	739862df61308a	미요시 야스나가
+full	cb6262c9802fc4	미요시 요시오키
+full	24b28d2072cc3c	미요시 요시카타
+full	dfcd4e08d843d7	미요시 요시쓰구
+full	4e7e6642a53469	무라이 사다카쓰
+full	7ec445ec80a607	무라카미 다케요시
+full	1235a4e223a0ef	무라카미 모토요시
+full	5510064c35f438	무라카미 요시키요
+full	3a2edc26431fca	멘주 가쓰테루
+full	056bfe1144c2c2	모리 다카모토
+full	18f78113507dbb	모리 데루모토
+full	5b6578b8fc864c	모리 히데모토
+full	8a58fd845f9cc7	모리 모토키요
+full	6ff540b00d0ff7	모리 모토나리
+full	2bdc8f78a2a228	모가미 요시아키
+full	a16ca3fca31b62	모가미 요시모리
+full	4402bff489e0fc	모치즈키 로쿠로
+full	99099b47f67274	모미이 노리나리
+full	dcfbfa16f76509	모모치 산다유
+full	75b65569954b36	모리 다헤에
+full	45f7d598abaddf	모리 나가요시
+full	aa5cd4348d6dbe	모리 요시나리
+full	37ea8175680f8b	모리 란마루
+full	33be2442ae7695	모리오카 노부모토
+full	679efc47f17152	모리시타 미치요
+full	1a8761174f179d	야자와 요리사다
+full	f6ae0384564e08	야자와 요리쓰나
+full	698f014ea6d517	야자와 요리야스
+full	7febe16a6902cc	야시로 가게요리
+full	ca7a026ec8e081	야스다 아키모토
+full	118bec623e28d1	야스다 가게모토
+full	0874b9552ab2ec	야스다 요시모토
+full	bd9da22d1083d9	야마우라 구니키요
+full	3404bc62a3c599	야마가타 마사카게
+full	0ab1bb986fefdf	야마자키 나가노리
+full	99e2b47128f1d8	야마다 아리노부
+full	5bf78c150b2a37	야마다 무네아키
+full	9d077f4e61a752	야마나 스케토요
+full	6a23053547a6b1	야마나 도요쿠니
+full	30d513717857da	야마나 도요사다
+full	d7cb3042f36fee	야마나카 시카노스케
+full	814f031d3788ed	야마노우치 가즈토요
+full	f290a8ae123842	야마모토 간스케
+full	69d2463e82cb6c	유키 도모카쓰
+full	81fd1707027607	유키 하루토모
+full	e624e0a1e2db25	유키 마사카쓰
+full	6939276dd68fff	유사 쓰구미쓰
+full	41907251a6c3f7	유사 모리미쓰
+full	cf21e793e3a3a7	유리 가마노스케
+full	f4e6e4f488b6c0	요시오카 사다카쓰
+full	b9f53e290c2310	요시오카 나가마스
+full	63d6507a6ea761	요시다 시게토시
+full	e3d2db37dfb042	요시다 마사시게
+full	b38fa414786503	요시히로 아키타다
+full	889921221d6d15	요시미 히로요리
+full	758cdff01b111a	요시미 마사요리
+full	d84e46a0056320	요다 노부시게
+full	4b7efc4d94655b	류조지 이에나리
+full	222a231c3700ec	류조지 다카노부
+full	2f36e7b28c4636	류조지 나가노부
+full	72ac00837766b7	류조지 노부치카
+full	32dd3a922c2ccf	류조지 마사이에
+full	79a4d160b9b5ab	루스 아키무네
+full	02abeb28d8a689	루스 마사카게
+full	a8f2d2c0c9d593	롯카쿠 요시카타
+full	61df1dc192f14a	롯카쿠 요시하루
+full	9f6763933c59dc	와키자카 야스하루
+full	1625edc18a8c45	와다 아키타메
+full	939da88165cd56	와다 고레마사
+full	cbf918eec132a4	와타나베 모리쓰나
+full	41bbe4783ea506	미나모토 요리토모
+full	6dc5d9983954f7	아시카가 다카우지
+full	bdaa21d11008bb	아베노 세이메이
+full	a53e27bbe8f8cc	기소 요시나카
+full	9be7a2a828ee80	기타바타케 아키이에
+full	f8b87ac8917343	구스노키 마사시게
+full	0b14e13226f9cf	사카노우에 다무라마로
+full	ec902904f59ccc	스가와라 미치자네
+full	7a6f4ee17cb132	다이라 마사카도
+full	6550d1f2dd05a3	나스노 요이치
+full	bca9f33badd451	호조 도키무네
+full	ae0aab40ff9125	미나모토 요시쓰네
+full	59ab3f2098df9b	무사시보 벤케이
+full	c96bc4087a2c60	야마토 다케루
+full	dfc09d6aa88af3	호조 소운
+full	dd36aec1abf5eb	오타 도칸
+full	63681601a5d224	호소카와 가쓰모토
+full	020f27a2a6c4ca	야마나 소젠
+full	e0884fa65e33d0	이마가와 우지치카
+full	4582e96a8b26a2	오다 노부히데
+full	f00561908b2023	나가오 다메카게
+full	035c45d5b1716c	아자이 스케마사
+full	a6836ce0d5076b	아마고 쓰네히사
+full	8e851330030f8d	류조지 이에카네
+full	dd26ceda8dabb4	다케다 노부토라
+full	293f2404147b87	아사쿠라 소테키
+full	9b2cab9e7d6d69	혼간지 렌뇨
+full	5a3bc0f99a3124	가토 단조
+full	93354450b45a9f	미나모토 시즈카
+full	23274738e02036	오다 이치
+full	91b58d918a7752	아자이 자차
+full	7e375772f8ef5d	사이토 기초
+full	e7f3e9e08cf126	하시바 오네
+full	19725eadbe1fff	다치바나 긴치요
+full	9fb8af0245a4aa	호소카와 가라샤
+full	cd8779795e4c62	마에다 마쓰
+full	9cf7171e9295f8	야마노우치 지요
+full	9b68a05b6dd259	스와 고료닌
+full	9ce3b39ad056f7	혼다 고마쓰
+full	75eedd4ed46520	도쿠가와 센
+full	bcf62b6472bf09	야규 무네요시
+full	4d3213de005f6a	야규 무네노리
+full	c2d70842dd5268	사사키 고지로
+full	010a723fa6057b	미야모토 무사시
+full	e82f5d0ba56da0	마루메 나가요시
+full	b730f990deea61	미코가미 덴젠
+full	b1a624718e01eb	야규 주베에
+full	86adbef08b75c0	도고 시게타카
+full	40105e7b0bcbf3	가미이즈미 노부쓰나
+full	bf5869104943a4	이토 잇토사이
+full	794ebbdd573d37	아카자 요시이에
+full	f83863752ccb6e	아사노 요시나가
+full	643bdf2bd943a2	아마쿠사 도키사다
+full	2d85a2c14fdd1c	아리마 도요우지
+full	7ab48f775d3da2	아리마 하루노부
+full	cecc1ad427ce57	이이 나오타카
+full	3b5dd97808e737	이이 나오토라
+full	d3e6d9ff38dd00	이코마 가즈마사
+full	d449c8bf772bbd	이코마 지카마사
+full	923c7073ca2d9e	이시다 시게이에
+full	dbe43ea6be37a9	이즈모노 오쿠니
+full	03eca6f382927b	이타쿠라 가쓰시게
+full	584dd54af9175a	이치조 가네사다
+full	af0806a256e860	이토 스케마스
+full	647babcb6f7656	이나바 사다미치
+full	5160609f36d046	우에다 시게야스
+full	07ea021ca57a3b	오사키 요시타카
+full	5078f10530321d	오타니 요시하루
+full	5b980e2bb17d1f	오가와 스케타다
+full	a0dd1c35e3a9cb	오쿠무라 나가토미
+full	073abfdb09a8ea	오다 히데노부
+full	9080dc3a041e77	오바타 가게노리
+full	f6c87f8f8eb03f	가사이 하루노부
+full	8d228dedf191dd	가신 고지
+full	8a2dc867f83a7e	가스야 다케노리
+full	f532aac7e205b6	가타쿠라 시게나가
+full	cfbbe5e1b4c155	가네모리 요시시게
+full	4f220261df9b67	가메이 고레노리
+full	245c59e7f86f15	가모 요리사토
+full	cec413c4de9f3a	가와지리 히데타카
+full	2e8e9cd9a91d9e	가와무라 시게요시
+full	6522e2645d5495	기이 시게후사
+full	e2df607fd091e3	기무라 시게나리
+full	e29b99a332e87d	교고쿠 다카토모
+full	41323ffa864bde	구쓰키 모토쓰나
+full	613d568c15c5d6	구마베 지카나가
+full	754152410e7f94	구루마 쓰나타다
+full	bf26b76a9fdd83	구와나 요시나리
+full	7aaf6ec0653374	고토 노부야스
+full	97aaa94648bea4	사이토 후쿠
+full	2130c5566cdd4e	사카자키 나오모리
+full	e99c918b987901	사나다 모리노부
+full	4bf64ac8410114	사노 후사쓰나
+full	d49d153821d1ca	시가 지카쓰구
+full	38a7367ab7b3f0	시부에 마사미쓰
+full	b2464d38f57fa3	시무라 아키야스
+full	1cd62d3f70cf1d	시로이시 무네자네
+full	407374ccb6cee1	신조 나오요리
+full	594c439bc33394	스기타니 젠주보
+full	2d65c81a6e012e	스즈키 모토노부
+full	51398d29af7f1a	스스키다 가네스케
+full	8981cdcdb58f94	다키가와 가쓰토시
+full	6206e77573c516	다케나카 시게카도
+full	7b198499478e16	다메 모토타다
+full	2e3737676e1301	쓰쿠시 히로카도
+full	560ee43d4063e7	데라자와 히로타카
+full	5f7f5c9387b6b6	도쿠가와 이에미쓰
+full	13fdeffc09a881	도쿠나가 나가마사
+full	a6bb3bd4f3aff6	도다 가쓰시게
+full	16265cf59068de	도다 시게마사
+full	7ef6aa941f4780	도미타 노부타카
+full	aae9135bc73353	나카가와 기요히데
+full	e3c42df54dd100	나카무라 가즈우지
+full	fcd47a487c40f2	나카야마 데루모리
+full	37c7bad13a4c69	나고야 산사부로
+full	a04befd74e315e	나스 스케하루
+full	70e44739e6c82f	나리타 우지나가
+full	128ea2de45a9d5	나리타 가이
+full	b2a886a399db2b	나리타 나가치카
+full	09c8e4eb24ac92	니와 나가시게
+full	12785876cc0a32	노베사와 미쓰노부
+full	b12fb18b1ca942	하시바 히데쓰구
+full	76c71c6de140cd	하치스카 이에마사
+full	6cf422e3990088	핫토리 야스나리
+full	3752bb85a4d3fe	하야시 라잔
+full	f9c625bc2f9e80	반 나오유키
+full	c2afce922ecd14	히라오카 요리카쓰
+full	6157f77e4e3b81	히라노 나가야스
+full	fd0e14ae378a1b	호리 히데하루
+full	14cde408678f4d	호리오 요시하루
+full	ed301151426bf7	마에다 도시마사
+full	a3e9e10968f1b7	마에노 나가야스
+full	a62fb148da6b9b	마쓰쿠라 시게마사
+full	9ed37fc6f79bb1	마쓰노 시게모토
+full	dfe5f033faafb3	마쓰마에 요시히로
+full	0714531c2ff878	마쓰라 시게노부
+full	2fd388c3d20a0b	미우라 안진
+full	36b9f89abb0f85	미슈쿠 마사토모
+full	73f38ae8eedef1	미즈노 가쓰나리
+full	3aad59428148a9	미조구치 히데카쓰
+full	de31d8f670c70c	미요시 이사
+full	1d7de521d0237a	미요시 세이카이
+full	e2cb775c90e269	무카이 마사쓰나
+full	c709b126dfcd52	무라이 나가요리
+full	cc341ee600e38f	모리 가쓰나가
+full	377dc9aa8c3b4f	모리 모토야스
+full	369628e6d70e9f	야시로 가쓰나가
+full	de49abe8a6081e	야마다 나가마사
+items	3fc7c0e18125cd	적락하야후네
+items	65d959badbd8f4	아시야솥
+items	7abf025c47b86a	아미다도솥
+items	d244ec0dc01551	아라키고려
+items	0c664f70032a26	안코쿠지차통
+items	1ed21695ab25b0	이나바효탄
+items	1becf1622941e9	우에스기효탄
+items	a0f59cb3544084	우치구모차통
+items	cdfa411dc1da05	우바구치솥
+items	0452f870a9335a	우라쿠이도
+items	6af7eb80fbb490	운학히키즈쓰
+items	0505bc55d0e5fd	오우치즈쓰
+items	37bc7bd8a42deb	오토고제솥
+items	614d96ee958236	온조지
+items	bde9c92cf5c6d1	가테키
+items	86cf1b321457eb	가라타치
+items	040e1e6863fca9	구키분린
+items	1efa2d2b1f9721	흑락다이코쿠
+items	c1263fa7842cfb	고쿠시나스
+items	ed7fcb4292b771	시가
+items	2ba98f3440f05c	시짓코쿠
+items	bac6fde3997336	시바타이도
+items	5f6c0000ef69e3	샤쿠하치
+items	e8dfc2cb5c1589	십이지솥
+items	27dd3e9ab41da3	주코코나스
+items	0e777165b6f510	주코분린
+items	37d7b0ee5a4faf	조오나스
+items	733ddbd0c3412f	시리하리솥
+items	7bc9f0c8f7ef06	스소노
+items	8b45024898255b	청자마황반
+items	3d1569271589c5	청자마쓰모토
+items	2afe67c31efd83	다이코도솥
+items	0d2e67b8c80078	다케나카차통
+items	36b666f9366c87	다비마쿠라
+items	a77085e49faf4f	다마가키분린
+items	5576540be7bbd6	다루마도솥
+items	1024e492860d45	쓰쿠모나스
+items	074d83dff69a02	쓰쓰이차통
+items	224742986d5bf0	나라시바차통
+items	8f51d3ad80f7fc	니타리나스
+items	351671d734e9c0	닛타가타쓰키
+items	350ef64ef69be2	하시다테
+items	c3eff6db6d3719	하쓰하나차통
+items	8aa6b6e36b629d	하루사메
+items	73f8a1f72bfe89	효고
+items	639b5f6e769cab	히라구모솥
+items	4e28a7db46a1ec	후지형솥
+items	ddfa5e438a77ff	후지나스
+items	a764fb376efc7e	호소카와이도
+items	0b49f2a5010939	혼간지차통
+items	72411e7211435c	혼노지분린
+items	05827ebac4fd8f	마쓰시마
+items	39923546c9fbbe	마쓰하나
+items	ad4240c717406e	마쓰모토나스
+items	d0b04da6a11bae	미카즈키
+items	181f85cbf22959	미시마후지
+items	2023576390012f	미야오차통
+items	474a2b2a219263	미야마기
+items	b76b6921fe41b9	미요시분인
+items	6b3175c5fb7526	야마나차통
+items	978cbad2e2ec51	유키오레
+items	fe7aafc3cf1b77	요나가
+items	887874abc5fd2c	린키항아리
+items	b20c36b765e832	루손항아리
+prov	c41f3eed039270	무쓰
+prov	4632f4626adae9	리쿠추
+prov	0bfe3eaa40bbd8	리쿠젠
+prov	e0de1c8fd49ced	우고
+prov	0ce068a765cbe2	우젠
+prov	f1ec5b6bfc2a49	이와키
+prov	5de4395e9a7433	이와시로
+prov	352626593e515a	에치고
+prov	263f63b505e451	히타치
+prov	44c753870e1cea	시모쓰케
+prov	fdc673c39c69b5	시모사
+prov	b0bd6e2c9848b0	아와
+prov	aa3646784d6e90	고즈케
+prov	e42a79231faff8	무사시
+prov	e5515910d67493	사가미
+prov	fa1b8fe711c866	노토
+prov	b99f8dc3ea76ee	엣추
+prov	54fc00c07a3524	히다
+prov	cfc85f7c9d7687	가가
+prov	1db04da81f50f4	에치젠
+prov	472d75a7d48f88	단고
+prov	25efb8249095a8	가이
+prov	bf2f987e21cae0	스루가
+prov	c9ab1a5f31d92e	시나노
+prov	3e1d254db1f03c	도토미
+prov	53f50e26742296	미카와
+prov	d05a3252b97bc2	이세
+prov	b1872ecbd21b46	미노
+prov	798c00c8e45a17	오와리
+prov	49d375d9f58923	오미
+prov	d816f2aae56a77	이가
+prov	1af2023f72ff63	야마시로
+prov	528a16bacbba70	야마토
+prov	19007afa785e25	기이
+prov	b171bd0e5cb0fb	셋쓰
+prov	3fa185ff0126d8	단바
+prov	f82472471426b9	하리마
+prov	edc743d4e4fcd6	이나바
+prov	51d67d6c44deb4	비젠
+prov	924a5bbbc638d5	이즈모
+prov	df4906000665b9	아키
+prov	81731d92bc0e81	이와미
+prov	346e974e3b6c36	스오
+prov	236326621ab8d5	사누키
+prov	ff4b2f52772df9	아와
+prov	9de9d2c7ae8008	이요
+prov	781268cc23c87a	도사
+prov	ffa70109a5adf5	분고
+prov	70597309a46b8c	히젠
+prov	18caac45f6e9fb	히고
+prov	255f73b82e0743	휴가
+prov	a1761c67ab4f6a	사쓰마
+skill	c28355e6fe9c10	속공
+skill	f7a7ac8d262645	질풍
+skill	5840173a5da4d2	간파
+skill	3b54e3eb033ce3	월벽
+skill	5029e7881d7b0c	대회군
+skill	793ae4d44b00b5	급습
+skill	6c086c1719899d	고무
+skill	140673f5ee8dc9	진정
+skill	c9ca2bcab57593	도발
+skill	7f9cc12fe8a625	혼란
+skill	f032dfe931957d	유언
+skill	bace7eae7899a2	화공
+skill	58b227097647bc	수공
+skill	8712604a15dd5e	화우
+skill	0b0ccd466f9c86	위광
+skill	5e881738c9fe6d	허보
+skill	145c6c5bc474bb	투척폭탄
+skill	79387a112e1be3	조야복
+skill	fc285378f8748a	창벽
+skill	ebbed15810459d	창차
+skill	79bfc8af13bf46	파성추
+skill	a0736aef03c960	미카와혼
+skill	9f01407b53dd60	일령구족
+skill	2a2c75791dc3fc	난전
+skill	54771e597d3e07	활자세
+skill	a2c8df6c28a9f8	불화살
+skill	26205dc7f0d2de	일제사격
+skill	67d337453ea213	화살비
+skill	d171a6c795de54	돌파
+skill	1d8284ba960a28	돌진
+skill	84c03500cd5fe6	풍림화산
+skill	8303779e9b596e	맹진
+skill	c4c30c3d7c65e2	수레바퀴진
+skill	29646cf4990801	저격
+skill	d69ca27fd75f75	우중사격
+skill	a0ce5ddd344f86	연격
+skill	6c7d26dce08bf4	삼단사격
+skill	be4f91cc44874f	조격
+skill	1f38f77895220d	대통
+skill	0e23972e6ac99f	구니쿠즈시
+skill	3b49877904b2c8	귀신시마즈
+skill	087fe9aec65577	불석신명
+skill	54a8e0d00c85ff	군신
+skill	06832c08df8062	가부키
