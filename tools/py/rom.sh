@@ -1,4 +1,4 @@
-set -e; bash scripts/kill.sh; sleep 1   # 에뮬레이터가 롬을 물고 있으면 쓰기가 끊긴다
+set -e; bash scripts/kill.sh || true; sleep 1   # 에뮬레이터가 롬을 물고 있으면 쓰기가 끊긴다
 T=tools/3dstool/3dstool.exe
 export PYTHONUTF8=1
 rm -rf _r; mkdir _r; cp -r exefs _r/exefs; [ -d _out/exefs ] && cp _out/exefs/* _r/exefs/; cp _out/code.bin _r/exefs/code.bin

@@ -91,7 +91,7 @@ def art(a,text,box,thr=185,sat=70,grow=2,font=None,st=1.4,fill=(255,255,255),lin
     a[:]=np.array(im)
 def alpha_box(a,i=0):
     x0,y0,x1,y1=bb(a[...,3]>60); return x0+i,y0+i,x1-i,y1-i
-def icon(a,zones,texts,frac=.70,grow=3,st=1.6,erase=True,fill=None,line=None,thr=None,font=None):
+def icon(a,zones,texts,frac=.70,grow=3,st=1.6,erase=True,fill=None,line=None,thr=None,font=None,ring=None):
     """그림 위 글자: zones 안에서 밝은 글자와 그 외곽선을 메우고 texts[(글,x0,y0,x1,y1)] 를 쓴다"""
     l=a[...,:3].astype(float).mean(2)*(a[...,3]>90); Z=np.zeros(l.shape,bool)
     for x0,y0,x1,y1 in zones: Z[y0:y1,x0:x1]=1
@@ -106,11 +106,31 @@ def icon(a,zones,texts,frac=.70,grow=3,st=1.6,erase=True,fill=None,line=None,thr
         M=cv2.dilate(B.astype(np.uint8),K3,iterations=grow)
         al=a[...,3].copy(); rgb=cv2.inpaint(np.ascontiguousarray(a[...,:3]),(M|(al<8)).astype(np.uint8),3,cv2.INPAINT_TELEA); na=cv2.inpaint(np.ascontiguousarray(al),M,3,cv2.INPAINT_TELEA)
         m=M>0; a[m,:3]=rgb[m]; a[m,3]=na[m]
+        if ring is not None: a[m]=np.where(ring[1][...,None],ring[0],a)[m]
     im=Image.fromarray(a); y0=min(t[2] for t in texts); y1=max(t[4] for t in texts)
     for t,xa,ya,xb,yb in texts:
         f=fill if fill.ndim==1 else np.array([[np.interp((ya+(yb-ya)*u-y0)/max(1,y1-y0),np.linspace(0,1,len(fill)),fill[:,k]) for k in range(3)] for u in(0,.5,1)])
         r=txt.fit(t,xb-xa,yb-ya,font=font or txt.HB,hs=1.0,stroke=st,fill=tuple(f) if f.ndim==1 else [tuple(c) for c in f],line=tuple(line),ref='한글'); txt.over(im,r,max(0,round((xa+xb-r.width)/2)),max(0,round((ya+yb-r.height)/2)))
     a[:]=np.array(im)
+def ringpool(P,Z,geo=None):
+    """둥근 테두리 복원: 같은 색 아이콘들 P(원본)에서 글자 구역 Z 밖의 화소를 반지름·높이가 비슷한 것끼리 중앙값으로 모은다 → (그림, 쓸 자리)"""
+    H,W=P[0].shape[:2]; yy,xx=np.mgrid[:H,:W].astype(float); pts=[]
+    for a,z in zip(P,Z):
+        c=a[...,:3].astype(int); sat=(c.max(2)-c.min(2)>95)&(a[...,3]>150)&~z; e=np.zeros_like(sat); e[:26]=1; pts.append(np.argwhere(sat&e&(np.hypot(xx-31,yy-31)>22)))
+    q=np.concatenate(pts).astype(float); cx,cy,R=geo or (0,0,0)
+    for _ in range(0 if geo else 6):   # 원 맞추기(벗어난 점은 빼며 반복)
+        A=np.c_[2*q[:,1],2*q[:,0],np.ones(len(q))]; s=np.linalg.lstsq(A,(q**2).sum(1),rcond=None)[0]; cx,cy=s[:2]; R=np.sqrt(s[2]+cx*cx+cy*cy)
+        d=abs(np.hypot(q[:,1]-cx,q[:,0]-cy)-R); q=q[d<=max(1.2,np.percentile(d,90))]
+    r=np.hypot(xx-cx,yy-cy); out=np.zeros((H,W,4),np.uint8); V=np.stack(P).astype(float); U=~np.stack(Z)
+    use=(r>R-2.2)&(r<R+1.9)
+    for y,x in np.argwhere(use):
+        m=(abs(r-r[y,x])<.55)&(abs(yy-y)<=9); v=np.concatenate([V[k][m&U[k]] for k in range(len(P))]); 
+        if len(v)<4: use[y,x]=0; continue
+        out[y,x]=np.median(v,0)
+    return out,use,(cx,cy,R)
+def pad(m,n):
+    """번짐이 잘리지 않게 둘레에 여백"""
+    o=Image.new('RGBA',(m.width+2*n,m.height+2*n)); o.paste(m,(n,n)); return o
 def stamp(a,t,ins=5,st=1.0):
     """짙은 얼룩 위 금박 글자"""
     l=a[...,:3].astype(int).max(2); op=a[...,3]>200; c=np.median(a[op&(l<np.percentile(l[op],35))][:,:3],0); B=op&(l>150); m=l>c.max()+12
@@ -122,9 +142,9 @@ def big(w,h,t,sz,fill,l1,l2,s1=2.2,s2=4.2,maxw=None,x=None,y=None,box=None):
     k=1 if not maxw else min(1,maxw/max(1,txt.render(t,sz,stroke=s2).width)); C=txt.render(t,sz,None,stroke=s1,fill=fill,line=l1); C=C.resize((round(C.width*k),C.height),Image.LANCZOS)
     X=x if x is not None else (w-A.width)//2; Y=y if y is not None else (h-A.height)//2
     txt.over(im,A,X,Y); txt.over(im,C,X+(A.width-C.width)//2,Y+(A.height-C.height)//2); return np.array(im)
-def panel(a,t,b,font,W,xlim=400,st=.7,align='l',ref_h=None):
+def panel(a,t,b,font,W,xlim=400,st=.7,align='l',ref_h=None,top=False):
     """고른 칸 위 작은 글자: 바로 옆 빈 칸의 색으로 행마다 채우고 다시 쓴다"""
-    x0,y0,x1,y1=b; X0,X1=max(0,x0-1),min(xlim,x1+2); Y0,Y1=max(0,y0-2),y1+2; q=a[Y0:Y1,X0:X1]; l=q[...,:3].astype(int).mean(2); g=l>=np.percentile(l,86); f=np.median(q[g][:,:3],0)
+    x0,y0,x1,y1=b; X0,X1=max(0,x0-1),min(xlim,x1+2); Y0,Y1=max(0,y0-2),y1+2; q=a[Y0:Y1,X0:X1]; l=q[...,:3].astype(int).mean(2); g=l>=np.percentile(l,97 if top else 86); f=np.median(q[g][:,:3],0)
     R=None
     for xs in((x1+3,x1+8),(x1+6,x1+11),(x0-4,x0-1)):
         if xs[1]>xlim or xs[0]<0: continue

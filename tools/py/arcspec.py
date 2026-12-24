@@ -9,12 +9,18 @@ def style(a):
     l=a[...,:3].astype(int).mean(2); op=a[...,3]>200; B=op&(l>=np.percentile(l[op],62)); D=op&(l<=np.percentile(l[op],7)); f=[]; ys=np.where(B.any(1))[0]
     for r in np.array_split(ys,4): g=B[r]; f.append(tuple(np.median(a[r][g][:,:3],0)))
     return f,tuple(np.median(a[D][:,:3],0)),im.bb(op)
-def draw(a,t,w,h,box=None,W=None,st=3,glow=1.5,f=None,ln=None,h_=None,hs=1.0):
-    F,L,b=style(a[:h,:w]); F=f or F; L=ln or L; x0,y0,x1,y1=box or b
+def style2(a):
+    """전술 글자: 채움은 획 안쪽(가장자리 흰 테 제외) 색, 테두리는 바깥 짙은 띠의 색"""
+    l=a[...,:3].astype(int).mean(2); c=a[...,:3].astype(int); al=a[...,3]; B=(al>235)&(l>150); ys=np.where(B.any(1))[0]; f=[]
+    for r in np.array_split(ys,4):
+        q=c[r][B[r]]; v=q.mean(1); f.append(tuple(np.median(q[(v<=np.percentile(v,60))&(v>=np.percentile(v,10))],0)))
+    d=(al>90)&(l<120); return f,tuple(np.median(a[d][:,:3],0)),im.bb(al>200)
+def draw(a,t,w,h,box=None,W=None,st=3,glow=1.5,f=None,ln=None,h_=None,hs=1.0,wide=0):
+    F,L,b=(style2 if wide else style)(a[:h,:w]); F=f or F; L=ln or L; x0,y0,x1,y1=box or b
     if y1-y0<40: y0,y1=(y0+y1)//2-26,(y0+y1)//2+26
     out=Image.new('RGBA',(a.shape[1],a.shape[0]))
     r=txt.fit(t,W or w-4,h_ or y1-y0,hs=hs,stroke=st,fill=F,line=L,ref='활'); cx=(x0+x1)/2; cy=(y0+y1)/2; x=round(max(0,min(cx-r.width/2,w-r.width))); y=round(max(0,min(cy-r.height/2,h-r.height)))
-    g=Image.new('RGBA',out.size); g.paste(r,(x,y)); m=np.array(g.filter(ImageFilter.GaussianBlur(glow))).astype(float); m[...,3]=np.minimum(255,m[...,3]*1.1); m[...,:3]=L; out=Image.alpha_composite(out,Image.fromarray(m.astype(np.uint8))); return np.array(Image.alpha_composite(out,g))
+    g=Image.new('RGBA',out.size); g.paste(r,(x,y)); m=np.array((g.filter(ImageFilter.MaxFilter(wide)) if wide else g).filter(ImageFilter.GaussianBlur(glow))).astype(float); m[...,3]=np.minimum(255,m[...,3]*(1.3 if wide else 1.1)); m[...,:3]=L; out=Image.alpha_composite(out,Image.fromarray(m.astype(np.uint8))); return np.array(Image.alpha_composite(out,g))
 def season(a,t,w,h):
     q=a[:h,:w].copy(); l=q[...,:3].astype(int)
     return q
@@ -49,13 +55,13 @@ def tactics():
             if len(G)!=len(P): print('글자 수 다름',arc,G,P); continue
             G.sort(key=lambda x:x[-2:]); M=dict(zip(G,P))
             def fn(n):
-                if n in M: t=M[n]; return (t,lambda a,w,h,t=t:draw(a,t,w,h,box=[34-26,34-26,34+26,34+26] if len(t)>1 else None,W=66,st=2.4,h_=None if len(t)==1 else (44 if len(t)==2 else 36),hs=1.12))
-                if 'senjutu' in n: return ('전술',lambda a,w,h:draw(a,'전술',w,h,hs=1.1))
+                if n in M: t=M[n]; return (t,lambda a,w,h,t=t:draw(a,t,w,h,box=[34-26,34-26,34+26,34+26] if len(t)>1 else None,W=62 if len(t)>1 else 60,st=2.4,h_=None if len(t)==1 else (44 if len(t)==2 else 36),hs=1.12,wide=5))
+                if 'senjutu' in n:
+                    import goal; b_=(j==0); return ('전술',lambda a,w,h:goal.glyph('전술',[10,9,110,58],[(65,115,180),(45,75,165),(20,25,145),(0,0,130)] if b_ else [(215,55,55),(190,35,35),(145,8,8),(125,0,0)],(180,228,242) if b_ else (245,185,185),(255,255,255))(a,w,h))
             b,n=patch(arc,fn); save(arc,b)
 ORDER={}
 def others():
-    b,_=patch('failed_eff',lambda n:('f',lambda a,w,h:draw(a,'목표 실패!',w,h,hs=1.1)) if n.startswith('failed') else None); save('failed_eff',b)
-    b,_=patch('success_eff',lambda n:{'success_eff_00':('목표',lambda a,w,h:draw(a,'목표',w,h,hs=1.1)),'success_eff_01':('달성!',lambda a,w,h:draw(a,'달성!',w,h,hs=1.1)),'success_eff_10':('목표w',lambda a,w,h:draw(a,'목표',w,h,ln=(255,255,255),f=[(190,215,250),(150,185,235),(70,100,180)],hs=1.1)),'success_eff_11':('달성w',lambda a,w,h:draw(a,'달성!',w,h,ln=(255,255,255),f=[(190,215,250),(150,185,235),(70,100,180)],hs=1.1))}.get(n)); save('success_eff',b)
+    import goal; goal.run()
     for k,t in(('spring','봄'),('summer','여름'),('autumn','가을'),('winter','겨울')):
         def fn(n,t=t):
             if not n.startswith('main_eff_season'): return

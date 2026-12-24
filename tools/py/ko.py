@@ -243,6 +243,11 @@ ev:
  ldrb r1,[r0,#-4]
  cmp r1,#0x20
  moveq r7,#74
+ ldrb r1,[r0,#-3]
+ cmp r1,#RYHI
+ ldrbeq r1,[r0,#-2]
+ cmpeq r1,#RYLO
+ moveq r7,#74
 tst:
  cmp r7,#0
  cmpne r8,#0
@@ -337,7 +342,7 @@ def hook(code):
         v=int(m.group(2),0)
         if v not in lits: lits.append(v)
         return f'ldr {m.group(1)},lit{lits.index(v)}'
-    src=re.sub(r'ldr (\w+),=(\w+)',f,ASM%(STRB,TB)).replace(' .ltorg','\n'.join(f'lit{i}:\n .word {v}' for i,v in enumerate(lits))+'\n b mask\n b entry\n b scale')
+    src=re.sub(r'ldr (\w+),=(\w+)',f,(ASM%(STRB,TB)).replace('RYHI',str(CODES[HANGUL.index('령')]>>8)).replace('RYLO',str(CODES[HANGUL.index('령')]&255))).replace(' .ltorg','\n'.join(f'lit{i}:\n .word {v}' for i,v in enumerate(lits))+'\n b mask\n b entry\n b scale')
     b=bytes(ks.asm(src,HK)[0]); assert len(b)<=0x2c9000-HK,len(b)
     assert not any(code[HK-0x100000:0x1c9000]),'빈 자리 아님'
     code[HK-0x100000:HK-0x100000+len(b)]=b; J=HK+len(b)-12

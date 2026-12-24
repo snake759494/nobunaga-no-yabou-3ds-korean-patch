@@ -29,8 +29,8 @@ X={9:[('성',97,24,122,45,'b')],10:[('성',97,24,122,45,'b')],14:[('성',60,24,8
 12:[(t,x0,136,x1,162,'b') for t,x0,x1 in zip('보통 맹장 고가 승려 닌자'.split(),(83,128,174,220,266),(121,166,212,259,307))],
 21:[('발매일',116,133,188,152,'b'),('블록 수',116,152,188,170,'b'),('엔',270,178,288,196,'y'),('엔',270,200,288,218,'y')],
 23:[('정치',73,117,109,137,'b'),('전투',73,137,109,157,'b'),('적성',73,197,108,217,'b'),('보병',132,197,164,216,'g')],71:[('적성',73,197,108,217,'b'),('보병',132,197,164,216,'g')],
-74:[('노멀',128,82,188,104,'n'),('노멀',161,150,221,172,'n'),('하드',127,105,182,129,'n'),('하드',272,148,326,173,'n')],77:[('노멀',128,82,188,104,'n'),('하드',127,105,182,129,'n')],75:[('전리품',13,22,82,48,'b')],
-79:[],80:[(t,x,y,x+w,y+17,'g') for x,L in((52,'벽_오르기 대기_효과 기동력'),(164,'공격력 공격력 사기'),(276,'방어력 방어력 적_사기')) for (t,w),y in zip(((q.replace('_',' '),53 if '_' in q else 46) for q in L.split()),(161,183,205))],
+74:[('노멀',128,82,188,104,'n'),('노멀',161,150,221,172,'n'),('하드',127,103,182,124,'n'),('하드',272,148,326,173,'n')],77:[('노멀',128,82,188,104,'n'),('하드',127,103,182,124,'n')],75:[('전리품',13,22,82,48,'b')],
+79:[],80:[(t,x,y,x+w,y+17,'g') for x,L in((52,'벽_오르기 대기효과 기동력'),(164,'공격력 공격력 사기'),(276,'방어력 방어력 적_사기')) for (t,w),y in zip(((q.replace('_',' '),53 if '_' in q else 46) for q in L.split()),(161,183,205))],
 84:[('년',48,20,66,43,'b'),('월',101,20,121,43,'b'),('가을',121,20,146,43,'b'),('내정',22,95,72,122,'b')],85:[('속공',46,47,96,80,'b'),('활자세',135,47,186,80,'b'),('맹진',229,49,273,80,'b')],
 86:[(t,x,y,x+31,y+18,'g') for t,x,y in zip('행군 창술 궁술 마술 화약 병기 병법 인술'.split(),(72,180,288,72,180,288,72,180),(149,149,149,175,175,175,201,201))],
 88:[('일째',28,1,57,21,'b'),('시',97,1,118,21,'b'),('공',34,27,52,45,'g'),('롯카쿠군',54,27,98,46,'g'),('군량',231,68,262,86,'y'),('병력',231,88,262,106,'y'),('아자이 히사마사대',113,157,187,175,'g'),('전투',113,196,146,214,'y'),('효과',268,196,299,214,'y')],
@@ -41,8 +41,13 @@ BADGE={'보병','기마','철포'}
 def lab(a,t,b,k,x_icon=0,line=0):
     x0,y0,x1,y1=b; w=x1-x0
     lim=320 if (a[100:140,330:400,:3]==0).all() else 400
-    if k=='n': im.redraw(a,t,[x0-3,y0-2,x1+4,y1+3],font=NB,mode='tex',grow=3,hs=1.0,st=.8); return
-    if k=='y': im.panel(a,t,b,NB,w+(6 if len(t)>2 else 8 if t=='부모' else 1),lim,.7,'c' if t in('금','엔') else 'l')
+    if k=='n':   # 노멀(흰 글자+파란 빛)·하드(회색)
+        o=a[y0:y1,x0:x1,:3].astype(int).copy(); X0,X1,Y0,Y1=(x0-5,x1+3,y0-4,y1+5) if t!='하드' else (x0-3,x1+4,y0,y1); L=a[Y0:Y1,X0-3:X0,:3].astype(float).mean(1); R=a[Y0:Y1,X1:X1+2,:3].astype(float).mean(1); u=np.linspace(0,1,X1-X0)[None,:,None]; a[Y0:Y1,X0:X1,:3]=L[:,None]*(1-u)+R[:,None]*u
+        I=im.Image.fromarray(a); hd=t=='하드'; r=txt.fit(t,w,15,font=NB,hs=1.0,stroke=.8,fill=(135,135,135) if hd else (240,250,255),line=(40,44,50) if hd else (20,90,165),ref='한글'); cx,cy=(x0+x1-r.width)//2,(y0+y1-r.height)//2
+        if not hd:
+            m=im.Image.new('L',I.size); m.paste(r.getchannel('A'),(cx,cy)); m=im.cv2.GaussianBlur(im.cv2.dilate(np.array(m),im.K3),(0,0),1.4); I.alpha_composite(im.Image.fromarray(np.dstack([np.full(m.shape+(3,),(25,115,205),np.uint8),(m*.8).astype(np.uint8)]),'RGBA'))
+        txt.over(I,r,cx,cy); a[:]=np.array(I); return
+    if k=='y': im.panel(a,t,b,NB,w+(6 if len(t)>2 else 8 if t=='부모' else 1),lim,.7,'c' if t in('금','엔') else 'l',top=t=='적성')
     elif k=='g': im.panel(a,t,[x0+x_icon,y0,x1,y1],NB,w-x_icon+2,lim,.5,ref_h=min(y1-y0+1,15))
     else: im.redraw(a,t,[max(0,x0-2),max(0,y0-2),x1+4,y1+(1 if line else 3)],font=HB,mode='tex',align='l',hs=1.0,w=w+6,rx=10)
 def one(B,i):
@@ -74,7 +79,7 @@ def one(B,i):
 def press(a,cy=(92,120,148),cx=160):
     m=im.Image.fromarray(a)
     for t,y in zip(('버튼을 누르거나','아래 화면을','터치하십시오'),cy):
-        q=txt.render(t,21,stroke=3.4,fill=(70,225,215),line=(70,225,215)).filter(im.ImageFilter.GaussianBlur(1.6)); r=txt.render(t,21,stroke=1.2,fill=(240,250,235),line=(15,80,95)); txt.over(m,q,cx-q.width//2,y-q.height//2); txt.over(m,r,cx-r.width//2,y-r.height//2)
+        q=txt.render(t,21,stroke=3.4,fill=(125,245,232),line=(125,245,232)); q=im.pad(q,8).filter(im.ImageFilter.GaussianBlur(2)); r=txt.render(t,21,stroke=1.2,fill=(255,250,205),line=(0,105,125)); txt.over(m,q,cx-q.width//2,y-q.height//2); txt.over(m,r,cx-r.width//2,y-r.height//2)
     return np.array(m)
 def run():
     import subprocess; IX=sorted(set(T)|set(X)|set(TT)|{97,99,102,60}); N=8

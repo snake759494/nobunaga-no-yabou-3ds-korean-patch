@@ -177,7 +177,7 @@ b2222e1f893c25	사기
 26b2e8feb6eb48	 금 
 cf570263f04db4	군량 30일분:
 fb5cf9c93ca97b	7일분:
-6b490b0de566a8	남은 병력
+6b490b0de566a8	남은병력
 229334bccbbf00	군량
 6f97cbc7dfce64	실력
 ade058204a542b	입문
@@ -197,9 +197,9 @@ d7767ff95c3c68	오슈
 8f42e410eb41ce	철갑선
 794275d53793f4	이벤트
 ea16dd815dd21c	퇴각
-afddf0eb6d46d9	공격 전술
-206e6a069e35b4	이동 전술
-330d852b728c1d	특수 전술
+afddf0eb6d46d9	공격전술
+206e6a069e35b4	이동전술
+330d852b728c1d	특수전술
 f35fa5ebaa1fce	전술
 4a227ff13edf83	개요
 34abc31dc7028b	공격

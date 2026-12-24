@@ -8,13 +8,13 @@
 - **로고·영상:** 타이틀 로고, 오프닝 동영상, HOME 메뉴 배너는 원본을 가리지 않고 작은 한글만 덧붙였습니다.
 - **한글 입력:** 신무장 이름과 독음, 군단 이름을 한글로 입력할 수 있습니다.
 
-고유 문장 4,846개와 메뉴·시스템 문자열, 이름을 모두 직접 번역했습니다. 현재 배포판은 **v1.0 (2026-12-24)**입니다.
+고유 문장 4,846개와 메뉴·시스템 문자열, 이름을 모두 직접 번역했습니다. 현재 배포판은 **v1.1 (2026-12-25)**입니다.
 
 [패치 다운로드](https://github.com/snake759494/nobunaga-no-yabou-3ds-korean-patch/releases/latest) · [기술 설명](docs/TECHNICAL.md) · [재빌드](docs/BUILD.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
 
 ![타이틀](docs/images/01_title.png)
 
-릴리즈에 첨부한 파일은 한글패치 **NobunagaNoYabou_3DS_KO_v1.0.xdelta** 하나입니다.
+릴리즈에 첨부한 파일은 한글패치 **NobunagaNoYabou_3DS_KO_v1.1.xdelta** 하나입니다.
 
 저장소에는 제작 소스와 한국어 번역만 공개합니다. 다음 파일은 넣지 않았습니다.
 - 원본 `.3ds`와 패치를 적용한 `.3ds`
@@ -39,11 +39,11 @@ GitHub가 자동으로 만드는 Source code ZIP/TAR는 저장소 소스를 압�
 | **원본 MD5** | `31f524383bfedf57750d9115081bbaa6` |
 | 원본 크기 | 536,870,912 바이트 |
 | 원본 SHA-1 | `4fdd7e4de4056d77a8abd4a260f99644e191fa93` |
-| xdelta 파일 크기 | 12,602,151 바이트 |
-| xdelta SHA-256 | `d90c442846f7576102ea10a030c0447a333b04e2a688d141f99f11b18b640bd7` |
+| xdelta 파일 크기 | 13,746,452 바이트 |
+| xdelta SHA-256 | `0004b90961b7d50ab6f71d6e2a128d731a175df3c2ee5e9f2589007f62d632a8` |
 | 적용 결과 크기 | 536,870,912 바이트 |
-| 적용 결과 MD5 | `1ab62244c31b3349eec1c9679dc918c7` |
-| 적용 결과 SHA-1 | `b9b26bff0749312ebfa7060d4b87812beca91b18` |
+| 적용 결과 MD5 | `b7555fc04a000fa85e89f0c436a691a9` |
+| 적용 결과 SHA-1 | `5e08bb60d0e5e3d1a62bca71ce49e404a24fa98c` |
 
 원본 게임 파일은 사용자가 직접 준비해야 합니다.
 
@@ -59,7 +59,7 @@ Get-FileHash -Algorithm MD5 -LiteralPath '.\Nobunaga no Yabou (Japan).3ds'
 
 ### 2. xdelta UI로 적용
 
-1. 릴리즈에서 `NobunagaNoYabou_3DS_KO_v1.0.xdelta`를 받습니다.
+1. 릴리즈에서 `NobunagaNoYabou_3DS_KO_v1.1.xdelta`를 받습니다.
 2. xdelta3 패치를 지원하는 도구에서 **Apply Patch** 기능을 엽니다.
 3. **Patch**에는 xdelta 파일을, **Source File**에는 해시가 일치하는 원본 `.3ds`를 선택합니다.
 4. **Output File**에는 새 파일 이름을 지정합니다(예: `Nobunaga no Yabou (Korean).3ds`).
@@ -69,7 +69,7 @@ xdelta는 호환성을 위해 압축 없이(`-0 -S none`) 만들었습니다. xd
 ### 명령줄로 적용
 
 ```powershell
-.\xdelta3.exe -d -B 536870912 -s '.\Nobunaga no Yabou (Japan).3ds' '.\NobunagaNoYabou_3DS_KO_v1.0.xdelta' '.\Nobunaga no Yabou (Korean).3ds'
+.\xdelta3.exe -d -B 536870912 -s '.\Nobunaga no Yabou (Japan).3ds' '.\NobunagaNoYabou_3DS_KO_v1.1.xdelta' '.\Nobunaga no Yabou (Korean).3ds'
 ```
 
 ### 3. 실행
@@ -85,12 +85,14 @@ xdelta는 호환성을 위해 압축 없이(`-0 -S none`) 만들었습니다. xd
 | ![시나리오 선택](docs/images/02_scenario.png) | ![본편 명령](docs/images/03_menu.png) |
 | ![내정·무장 선택](docs/images/04_council.png) | ![시나리오 도입부](docs/images/05_event.png) |
 | ![군웅쟁패 전투](docs/images/06_battle.png) | ![튜토리얼](docs/images/07_tutorial.png) |
-| ![신무장 한글 입력](docs/images/08_edit.png) | ![천하통일 엔딩](docs/images/09_ending.png) |
+| ![신무장 한글 입력](docs/images/08_edit.png) | ![역사 이벤트](docs/images/12_honnoji.png) |
+| ![병법 교서](docs/images/11_book.png) | ![스타트 메뉴](docs/images/10_start.png) |
+| ![천하통일 엔딩](docs/images/09_ending.png) |
 
 ## 알려진 한계
 
-- Azahar(에뮬레이터)에서 본편 명령, 전투, 다섯 시나리오의 시작, 튜토리얼 9장, 군웅쟁패, 신무장 등록, 천하통일 엔딩과 스태프 롤을 확인했습니다. 일부는 치트로 진행했고, 모든 시나리오를 처음부터 끝까지 플레이하지는 않았습니다.
-- 엇갈림 통신 상대와 주고받는 화면, 군웅쟁패의 목표 달성 화면은 직접 띄워 보지 못했습니다(그림과 문장은 번역했습니다).
+- Azahar(에뮬레이터)에서 본편의 모든 명령과 전투, 다섯 시나리오의 진행, 역사 이벤트 전체와 선택 갈래, 튜토리얼 9장, 병법 교서, 군웅쟁패(목표 달성·실패 포함), 신무장 등록, 천하통일 엔딩과 스태프 롤을 확인했습니다. 일부는 치트로 진행했고, 모든 시나리오를 처음부터 끝까지 플레이하지는 않았습니다.
+- 엇갈림 통신 상대와 주고받는 화면은 직접 띄워 보지 못했습니다(그림과 문장은 번역했습니다).
 - 실기 실행은 직접 확인하지 못했습니다.
 - 스태프 이름은 한자의 일반적인 읽기로 옮겨 실제 읽기와 다를 수 있습니다.
 
